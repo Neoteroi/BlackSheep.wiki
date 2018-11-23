@@ -1,4 +1,3 @@
-# Middlewares
 BlackSheep supports middlewares, providing a flexible way to define chains of functions to handle requests. A possible example is to define middlewares that implement authentication and authorization logic. When configured, middlewares are applied to every web request. 
 
 > **Note:** When a function should be called only for certain routes, use instead a wrapper function.

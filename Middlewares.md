@@ -9,7 +9,7 @@ Configuring middlewares is straightforward:
 
 ```python
 from blacksheep.server import Application
-from blacksheep.entities import HttpResponse, TextContent
+from blacksheep import HttpResponse, TextContent
 
 
 app = Application()

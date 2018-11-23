@@ -1,4 +1,3 @@
-# Routing
 BlackSheep framework implements routing, as a way to register handlers for different request paths.
 
 Examples

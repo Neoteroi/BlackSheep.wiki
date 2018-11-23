@@ -1,4 +1,3 @@
-# Wrapping functions
 This piece of documentation describes a pattern when coding Python asynchronous applications, and the recommended way of implementing logic such as authentication, for specific routes.
 
 Consider the following scenario:

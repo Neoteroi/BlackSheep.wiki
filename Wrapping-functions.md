@@ -7,7 +7,7 @@ Consider the following scenario:
 
 ```python
 from blacksheep.server import Application
-from blacksheep.entities import HttpResponse, TextContent
+from blacksheep import HttpResponse, TextContent
 
 
 app = Application()

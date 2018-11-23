@@ -1,5 +1,3 @@
-# Story behind BlackSheep framework
-
 In 2016 I read the article [uvloop: Blazing fast Python networking](https://magic.io/blog/uvloop-blazing-fast-python-networking/) by Yury Selivanov. I got interested in `Cython`, and fascinated with `uvloop`, which is a wrapper to use `libuv` networking library in Python, and `httptools`, wrapper for `HTTP Parser` C library used in Node.js.
 
 In my private time I was already using `Node.js` and, with Python, `aiohttp` and `asyncio` to implement API doing non-blocking IO operations. In the past I used `Flask` when coding in Python, admiring its design and clean code API. 

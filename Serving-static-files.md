@@ -1,4 +1,3 @@
-# Serving static files
 BlackSheep implements two models to serve static files:
 * dynamic mode
 * static mode

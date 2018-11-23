@@ -1,0 +1,26 @@
+BlackSheep implements an integration with built-in `logging` module, for access and error logs. Logging is completely disabled by default and there are no hidden "fees" during code execution, due to no-op logging calls. Enabling this kind of logging causes the configuration of a dedicated middleware.
+
+In this example, logging is enabled for accesses and application messages: logging happens on console and on rotating files on the file system.
+```python
+import logging
+from blacksheep import HttpResponse, TextContent
+from blacksheep.server import Application
+
+
+logging.basicConfig(level=logging.DEBUG,
+                    format='%(levelname)s %(message)s - %(asctime)s')
+
+app = Application()
+
+app.use_sync_logging()
+
+
+@app.route('/')
+async def home(request):
+    return HttpResponse(200, content=TextContent(f'Hello, World! {datetime.utcnow().isoformat()}'))
+
+
+app.start()
+```
+
+Custom logging can be achieved implementing middlewares as desired, for example to integrate with services such as [Datadog](https://www.datadoghq.com) or [Azure Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-overview).

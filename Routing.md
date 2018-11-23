@@ -1,0 +1,70 @@
+# Routing
+BlackSheep framework implements routing, as a way to register handlers for different request paths.
+
+Examples
+```python
+from blacksheep.server import Application
+from blacksheep.entities import HttpResponse, TextContent
+
+
+app = Application()
+
+
+@app.router.get('/api/item/:item_id')
+async def get_item_by_id(request):
+    item_id = request.route_match.get('item_id')
+    #  TODO
+
+
+@app.router.post('/api/item')
+async def create_item(request):
+    data = await request.json()
+    #  TODO
+
+
+@app.router.delete('/api/item/:item_id')
+async def delete_item(request):
+    item_id = request.route_match.get('item_id')
+    #  TODO
+
+app.start()
+```
+
+Another option is to use the `app.route` function, to register the same handler to more methods:
+```python
+@app.route('/foo', methods=['GET', 'HEAD'])
+async def foo(request):
+    #  TODO
+```
+
+Yet another option, alternative to decorators, is as follows:
+
+```python
+from blacksheep.server import Application
+from blacksheep.entities import HttpResponse, TextContent
+
+
+app = Application()
+
+
+async def get_item_by_id(request):
+    item_id = request.route_match.get('item_id')
+    #  TODO
+
+
+async def create_item(request):
+    data = await request.json()
+    #  TODO
+
+
+async def delete_item_by_id(request):
+    item_id = request.route_match.get('item_id')
+    #  TODO
+
+
+app.router.add_get('/api/item/:item_id', get_item_by_id)
+app.router.add_post('/api/item', create_item)
+app.router.add_delete('/api/item/:item_id', delete_item_by_id)
+
+app.start()
+```

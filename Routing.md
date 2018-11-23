@@ -4,7 +4,7 @@ BlackSheep framework implements routing, as a way to register handlers for diffe
 Examples
 ```python
 from blacksheep.server import Application
-from blacksheep.entities import HttpResponse, TextContent
+from blacksheep import HttpResponse, TextContent
 
 
 app = Application()

@@ -13,7 +13,7 @@ async def get_chunked_text(request):
 
     return HttpResponse(200, content=HttpContent(b'text/plain', data=chunk_text))
 
-@app.router.get('/chunked-text')
+@app.router.get('/chunked-text-async-generator')
 async def get_chunked_text(request):
     async def chunk_example():
         yield b'Lorem'

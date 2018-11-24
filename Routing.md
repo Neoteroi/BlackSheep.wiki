@@ -67,3 +67,6 @@ app.router.add_delete('/api/item/:item_id', delete_item_by_id)
 
 app.start()
 ```
+
+## Note on caching
+The `Router` should not be modified after application startup: calls to `get_match` with same method and path parameters are cached using `functools.lru_cache`.

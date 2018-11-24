@@ -21,5 +21,6 @@ pytest
 # Testing a release in TEST environment of PyPi
 
 ```bash
-pip install --index-url https://test.pypi.org/simple blacksheep --extra-index-url https://pypi.org/simple
+pip install --index-url https://test.pypi.org/simple blacksheep \
+            --extra-index-url https://pypi.org/simple
 ```

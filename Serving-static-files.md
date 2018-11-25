@@ -56,3 +56,6 @@ In both cases, only files with configured extension are served to the client. By
 '.mp4',
 '.mp3'
 ```
+
+## ETag and If-None-Match
+`ETag`, `If-None-Match` and HTTP Status 304 Not Modified are handled automatically, as well as support for `HEAD` requests returning only headers with information about the files.

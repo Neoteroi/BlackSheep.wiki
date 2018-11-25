@@ -1,4 +1,10 @@
-Welcome to the BlackSheep wiki!
+Welcome to the **BlackSheep** wiki!
+
+<p align="left">
+  <img width="320" height="271" src="https://raw.githubusercontent.com/RobertoPrevato/BlackSheep/master/black-sheep.svg?sanitize=true" alt="Black Sheep">
+</p>
+
+---
 
 * [Introduction: the story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
 * [Examples](https://github.com/RobertoPrevato/BlackSheep/wiki/Examples)

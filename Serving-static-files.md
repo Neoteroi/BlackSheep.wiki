@@ -36,8 +36,8 @@ app.start()
 
 > **Note:** `discovery` mode is currently not implemented for static files: it is not possible to return folder information with a list of contents, as it is instead for dynamic mode.
 
-## In both cases
-In both cases, only files with configured extension are served to the client. By default, only files with these extensions are served (case insensitive check):
+## Extensions
+Both in dynamic and static mode, only files with configured extension are served to the client. By default, only files with these extensions are served (case insensitive check):
 
 ```python
 '.txt',
@@ -57,5 +57,19 @@ In both cases, only files with configured extension are served to the client. By
 '.mp3'
 ```
 
+To configure extensions, use the dedicated parameter:
+```python
+app.serve_files('folder_name_one', extensions={'.foo', '.as-you-desire'})
+
+app.serve_static_files('folder_name_two', extensions={'.foo', '.as-you-desire'})
+```
+
 ## ETag and If-None-Match
 `ETag`, `If-None-Match` and HTTP Status 304 Not Modified are handled automatically, as well as support for `HEAD` requests returning only headers with information about the files.
+
+## Configurable Cache-Control
+To control `Cache-Control` `max-age` HTTP header, use `cache_max_age` parameter (defaults to 10800 seconds).
+
+```python
+app.serve_static_files('folder_name', cache_max_age=90000)
+```

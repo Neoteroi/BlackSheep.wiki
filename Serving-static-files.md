@@ -37,7 +37,7 @@ app.start()
 > **Note:** `discovery` mode is currently not implemented for static files: it is not possible to return folder information with a list of contents, as it is instead for dynamic mode.
 
 ## In both cases
-In both cases, only files with configured extension are served to the client. By default, only files with these extensions are served:
+In both cases, only files with configured extension are served to the client. By default, only files with these extensions are served (case insensitive check):
 
 ```python
 '.txt',

@@ -80,13 +80,13 @@ Route parameters can be defined using `:` signs at the beginning of a path fragm
 /api/v1/users/:user_id/account/:account_id
 ```
 
-Route parameters are then accessible from the request object, through `match_info` property:
+Route parameters are then accessible from the request object, through `route_values` property:
 
 ```python
 
 @app.route('/api/v1/users/:user_id/account/:account_id')
 async def get_user_account(request):
-    user_id = request.match_info.get('user_id')
-    account_id = request.match_info.get('account_id')
+    user_id = request.route_values.get('user_id')
+    account_id = request.route_values.get('account_id')
     # ...
 ```

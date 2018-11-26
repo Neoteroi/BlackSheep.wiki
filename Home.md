@@ -11,6 +11,7 @@ Welcome to the **BlackSheep** wiki!
 * [Routing](https://github.com/RobertoPrevato/BlackSheep/wiki/Routing)
 * [Middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Middlewares)
 * [Logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Logging)
+* [Application events](https://github.com/RobertoPrevato/BlackSheep/wiki/Application-events)
 * [Serving static files](https://github.com/RobertoPrevato/BlackSheep/wiki/Serving-static-files)
 * [Wrapping functions](https://github.com/RobertoPrevato/BlackSheep/wiki/Wrapping-functions)
 * [Chunked encoding](https://github.com/RobertoPrevato/BlackSheep/wiki/Chunked-encoding)

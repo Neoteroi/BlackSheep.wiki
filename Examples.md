@@ -14,7 +14,7 @@ async def home(request):
 app.start()
 ```
 
-# Returning HTML content
+# Serving HTML content
 ```python
 from datetime import datetime
 from blacksheep.server import Application

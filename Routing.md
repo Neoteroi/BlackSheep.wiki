@@ -70,3 +70,12 @@ app.start()
 
 ## Note on caching
 The `Router` should not be modified after application startup: calls to `get_match` with same method and path parameters are cached using `functools.lru_cache`.
+
+## Route parameters
+Route parameters can be defined using `:` signs at the beginning of a path fragment:
+
+```
+/api/v1/users/:user_id
+
+/api/v1/users/:user_id/account/:account_id
+```

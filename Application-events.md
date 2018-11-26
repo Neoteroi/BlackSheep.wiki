@@ -18,4 +18,4 @@ async def on_stop(app):
 app.on_stop += on_stop
 ```
 
-Many event handlers can be registered to the same event, they are executed in the same order as they are registered.
+Many event handlers can be registered to the same event. Event handlers are executed in the same order as they are registered.

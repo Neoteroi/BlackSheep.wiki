@@ -13,8 +13,8 @@ I started the implementation of my framework in August 2018, during summer holid
 
 A few months later, Frank Vieira published `Vibora`: a web framework built on Selivanov's work, relying heavily on Cython and optimization granted by static typing for operations that are common in web frameworks. Vibora is a beta, but it obtained a big visibility in Python community: the project got more than four thousands stars in GitHub in a few days. Vieira did exactly the same thing that I had in mind: we surely followed a similar reasoning after being influenced by Selivanov.
 
-I analyzed Vibora's code, learning many things about `asyncio`. Even though we started from similar reasoning, Frank Vieira's project is more ambitious and has a wider scope than the framework I had in mind. Vibora includes:
-* sessions in its core package, while I am more interested in session-less APIs, and currently I am postponing support for sessions for the future
+I analyzed Vibora's code, learning many things about `Cython`. Even though we started from similar reasoning, Frank Vieira's project is more ambitious and has a wider scope than the framework I had in mind. Vibora includes:
+* sessions in its core package, while I am interested in session-less APIs, and currently I am postponing support for sessions for the future (lately I only worked on session-less apis using JWT Bearer tokens)
 * Cythonized template engine, while I am not interested in writing a new template engine on the server side, since in the last years I always created SPA that built HTML on the client side (in other words, integrating with Jinja2 is perfect solution for the scope of my project)
 * built-in caching mechanism, while I am not interested in including in-memory caching mechanism inside the core project of my web framework: anything like this should reside in a dedicated library, in my opinion
 

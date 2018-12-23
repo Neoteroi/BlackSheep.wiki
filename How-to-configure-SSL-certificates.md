@@ -8,7 +8,7 @@ from blacksheep.server import Application, ServerOptions
 
 app = Application(options=ServerOptions(host='localhost', port=443))
 
-app.use_server_cert('yourcertificate.crt', 'yourcertificate.key')
+app.use_server_cert('example.crt', 'example.key')
 ```
 
 ### Alternative:
@@ -19,7 +19,7 @@ import ssl
 from blacksheep.server import Application, ServerOptions
 
 context = ssl.create_default_context(ssl.Purpose.CLIENT_AUTH)
-context.load_cert_chain(certfile='yourcertificate.crt', keyfile='yourcertificate.crt')
+context.load_cert_chain(certfile='example.crt', keyfile='example.key')
 
 app = Application(options=ServerOptions(host='localhost', port=443, ssl_context=context))
 ```
@@ -27,9 +27,9 @@ app = Application(options=ServerOptions(host='localhost', port=443, ssl_context=
 ## How to create a self-signed certificate for local development
 *1.* Generate a private key and a certificate
 ```bash
-openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes -keyout yourlocalhost.key -out yourlocalhost.crt -subj /CN=localhost -addext subjectAltName=DNS:localhost,IP:127.0.0.1
+openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes -keyout example.key -out example.crt -subj /CN=localhost -addext subjectAltName=DNS:localhost,IP:127.0.0.1
 ```
 
-*2.* Configure your web application to use them, like described above. At this point your web application is already able to handle requests and responses over HTTPS, but your browsers won't trust the certificate. All complex work is done inside `asyncio`: the SSLContext is used in the [`asyncio.loop.create_server`](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.loop.create_server) function.
+*2.* Configure your web application to use them, like described above. At this point your web application is able to handle requests and responses over HTTPS, but your browsers won't trust the certificate. All complex work is done inside `asyncio`: the SSLContext is used in the [`asyncio.loop.create_server`](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.loop.create_server) function.
 
-*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome just look for 'certificates' and use the `Import` feature to import `yourlocalhost.crt`. Additional configuration is needed for `Firefox` (not covered here).
+*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome just look for 'certificates' and use the `Import` feature to import `example.crt`. Additional configuration is needed for `Firefox` (not covered here).

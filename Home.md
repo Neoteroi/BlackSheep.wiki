@@ -15,6 +15,7 @@ Welcome to the **BlackSheep** wiki!
 * [Serving static files](https://github.com/RobertoPrevato/BlackSheep/wiki/Serving-static-files)
 * [Wrapping functions](https://github.com/RobertoPrevato/BlackSheep/wiki/Wrapping-functions)
 * [Chunked encoding](https://github.com/RobertoPrevato/BlackSheep/wiki/Chunked-encoding)
+* [Configuring server SSL certificates](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-configure-SSL-certificates)
 
 ---
 For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).

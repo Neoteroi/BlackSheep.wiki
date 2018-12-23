@@ -32,4 +32,4 @@ openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes -keyout example.key
 
 *2.* Configure your web application to use them, like described above. At this point your web application is able to handle requests and responses over HTTPS, but your browsers won't trust the certificate. All complex work is done inside `asyncio`: the SSLContext is used in the [`asyncio.loop.create_server`](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.loop.create_server) function.
 
-*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome just look for 'certificates' and use the `Import` feature to import `example.crt`. Additional configuration is needed for `Firefox` (not covered here).
+*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome just go to `Settings`, look for 'certificates'; go to this section and use the `Import` feature to import `example.crt`. Additional configuration is needed for `Firefox` (not covered here).

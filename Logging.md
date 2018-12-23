@@ -24,3 +24,9 @@ app.start()
 ```
 
 Custom logging can be achieved implementing middlewares as desired, for example to integrate with services such as [Datadog](https://www.datadoghq.com) or [Azure Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-overview).
+
+## Recommendations
+The author created a library to work with async-friendly logging destinations (databases, external apis, etc.); and also a library to integrate with Azure Application Insights from applications using `asyncio`. It is recommended to use async-friendly ways to log, and a system like Application Insights to collect telemetries from web applications.
+
+* [rolog](github.com/RobertoPrevato/rolog)
+* [asynapplicationinsights](github.com/RobertoPrevato/asynapplicationinsights)

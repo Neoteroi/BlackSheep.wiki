@@ -1,4 +1,3 @@
-The server implementation in BlackSheep supports SSL certificates, to serve over HTTPS.
 This page describes how to configure an SSL certificate for a server, and also how to configure a self-signed SSL certificate for local development, using `openssl` tool.
 
 ## Using HTTPS

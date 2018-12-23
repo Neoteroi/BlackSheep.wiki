@@ -5,6 +5,7 @@ Welcome to the **BlackSheep** wiki!
 </p>
 
 ---
+## Server
 
 * [Introduction: the story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
 * [Examples](https://github.com/RobertoPrevato/BlackSheep/wiki/Examples)
@@ -16,6 +17,9 @@ Welcome to the **BlackSheep** wiki!
 * [Wrapping functions](https://github.com/RobertoPrevato/BlackSheep/wiki/Wrapping-functions)
 * [Chunked encoding](https://github.com/RobertoPrevato/BlackSheep/wiki/Chunked-encoding)
 * [Configuring server SSL certificates](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-configure-SSL-certificates)
+
+## Client
+_wip_.
 
 ---
 For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).

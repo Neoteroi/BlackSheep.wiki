@@ -25,7 +25,7 @@ app = Application(options=ServerOptions(host='localhost', port=443, ssl_context=
 ```
 
 ## How to create a self-signed certificate for local development
-*1.* Generate a private key and a certificate
+*1.* Generate a private key and a certificate (here code for `openssl` tool)
 ```bash
 openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes -keyout example.key -out example.crt -subj /CN=localhost -addext subjectAltName=DNS:localhost,IP:127.0.0.1
 ```

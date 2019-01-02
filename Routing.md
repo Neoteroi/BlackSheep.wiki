@@ -11,7 +11,7 @@ app = Application()
 
 @app.router.get('/api/item/:item_id')
 async def get_item_by_id(request):
-    item_id = request.route_match.get('item_id')
+    item_id = request.route_values.get('item_id')
     #  TODO
 
 
@@ -23,7 +23,7 @@ async def create_item(request):
 
 @app.router.delete('/api/item/:item_id')
 async def delete_item(request):
-    item_id = request.route_match.get('item_id')
+    item_id = request.route_values.get('item_id')
     #  TODO
 
 app.start()
@@ -47,7 +47,7 @@ app = Application()
 
 
 async def get_item_by_id(request):
-    item_id = request.route_match.get('item_id')
+    item_id = request.route_values.get('item_id')
     #  TODO
 
 
@@ -57,7 +57,7 @@ async def create_item(request):
 
 
 async def delete_item_by_id(request):
-    item_id = request.route_match.get('item_id')
+    item_id = request.route_values.get('item_id')
     #  TODO
 
 

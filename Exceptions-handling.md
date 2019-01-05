@@ -1,5 +1,14 @@
-BlackSheep implements a strategy for exception handling.
+BlackSheep implements a strategy for exception handling. Every `Application` object has a `exception_handlers` dictionary (`dict` type), that can be configured with `int` and `type` keys, and exception handlers values. Exceptions inheriting from `HttpException` type are mapped to handlers by their status code, using the `int` keys. While user defined exceptions are mapped to handlers by their type.
 
+## Exception handler
+```python
+# where Request and Response are classes from blacksheep
+
+async def exception_handler(self, request: Request, exc: Exception) -> Response:
+    pass
+```
+
+Example:
 ```python
 
 class CustomException(Exception):

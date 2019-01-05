@@ -17,6 +17,8 @@ Welcome to the **BlackSheep** wiki!
 * [Wrapping functions](https://github.com/RobertoPrevato/BlackSheep/wiki/Wrapping-functions)
 * [Chunked encoding](https://github.com/RobertoPrevato/BlackSheep/wiki/Chunked-encoding)
 * [Configuring server SSL certificates](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-configure-SSL-certificates)
+* [Integration with Jinja2](https://github.com/RobertoPrevato/BlackSheep/wiki/Jinja2)
+* [Strategy to handle exceptions](https://github.com/RobertoPrevato/BlackSheep/wiki/Exceptions-handling)
 
 ## Client
 _wip_.

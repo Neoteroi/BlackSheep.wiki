@@ -12,7 +12,8 @@ from blacksheep.server.templating import use_templates
 
 app = Application()
 
-# NB: this example requires a package called 'app'; containing a 'templates' folder (regular Jinja2 setup)
+# NB: this example requires a package called 'app'; 
+# containing a 'templates' folder (regular Jinja2 setup)
 view = use_templates(app, loader=PackageLoader('app', 'templates'))
 
 # view is a function that returns rendered HTML views; it can be used this way:

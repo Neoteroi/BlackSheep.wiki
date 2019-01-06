@@ -90,7 +90,7 @@ async def with_query(request: Request, y: Optional[int]):
 ```
 
 ```python
-from typing import Optional
+from typing import List, Optional
 
 @app.route('/with-query')
 async def with_query(request: Request, y: Optional[List[int]]):
@@ -103,3 +103,5 @@ async def with_query(request: Request, y: Optional[List[int]]):
     # example:   /with-query?y=foo  is not valid; BadRequest response is returned with a descriptive message
     pass
 ```
+
+

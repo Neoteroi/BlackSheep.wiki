@@ -44,7 +44,7 @@ async def example(message, another_message):
 ```
 
 ### Query string parameters
-Exactly like route parameters, query string parameters are automatically injected to request handlers when applicable, by matching name.
+Exactly like route parameters, query string parameters are automatically injected to request handlers when applicable, by matching name. No need to remember how to read the query values from the request object!
 ```python
 @app.route('/with-query')
 async def with_query(request: Request, search: str):

@@ -24,7 +24,8 @@ app.exceptions_handlers[CustomException] = exception_handler
 
 @app.router.get(b'/')
 async def home(request):
-    # of course, the exception can be risen at any point (in your business logic layer; for example)
+    # of course, the exception can be risen at any point 
+    # for example in the business logic layer
     raise CustomException()
 
 ```

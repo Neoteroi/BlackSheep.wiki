@@ -68,7 +68,8 @@ from typing import List
 
 @app.route('/with-query')
 async def with_query(request: Request, x: List[str], y: int):
-    # the function is called when `y` can be parsed as integer; BadRequest is returned otherwise
+    # the function is called when `y` can be parsed as integer; 
+    # BadRequest is returned otherwise
     # and x must be present, 
     # example:   /with-query?x=foo&x=ufo&y=20
     pass
@@ -80,7 +81,8 @@ from typing import Optional
 
 @app.route('/with-query')
 async def with_query(request: Request, y: Optional[int]):
-    # the function is called when `y` is None, or can be parsed as integer; BadRequest is returned otherwise
+    # the function is called when `y` is None, or can be parsed as integer; 
+    # BadRequest is returned otherwise
     # example:   /with-query  is valid
     # example:   /with-query?y=20  is valid
     # example:   /with-query?y=foo  is not valid; BadRequest response is returned with a descriptive message
@@ -92,7 +94,8 @@ from typing import Optional
 
 @app.route('/with-query')
 async def with_query(request: Request, y: Optional[List[int]]):
-    # the function is called when `y` is None, or can be parsed as list of integers; BadRequest is returned otherwise
+    # the function is called when `y` is None, or can be parsed as list of integers; 
+    # BadRequest is returned otherwise
     # example:   /with-query  is valid
     # example:   /with-query?y=20  is valid  -> function is called with [20]
     # example:   /with-query?y=20&y=12  is valid  -> function is called with [20, 12]

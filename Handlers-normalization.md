@@ -10,14 +10,15 @@ async def home(request: Request) -> Response:
 
 However, request handlers can be defined with different signatures, depending on their expected parameters:
 
-**Without any input**
+### Without any input
 ```python
 @app.route('/home')
 async def home():
     return text(f'Hello, World! {datetime.utcnow().isoformat()}')
 ```
 
-**Synchronous functions**
+### Synchronous functions
+
 Synchronous functions, without `async` and `await` syntax. They are automatically wrapped in a `async` function, since the framework expects these.
 ```python
 @app.route('/foo')
@@ -26,7 +27,8 @@ def foo_message(request):
     pass
 ```
 
-**Route parameters**
+### Route parameters
+
 Route parameters are automatically bound and injected to request handlers defined by the users of the framework, by matching name. No need to remember how to read the route values from the request object!
 
 ```python
@@ -35,15 +37,14 @@ def echo(message):
     return text(message)
 ```
 
-**Query string parameters**
+### Query string parameters
 ```python
 @app.route('/with-query')
 async def with_query(request: Request, search: str):
     pass
 ```
 
-
-**Type hinting and automatic parsing of parameters**
+### Type hinting and automatic parsing of parameters
 For both route bound parameters and query string parameters, BlackSheep framework parses automatically symple types and `List[]` objects.
 
 ```python

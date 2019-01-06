@@ -8,7 +8,7 @@ async def home(request: Request) -> Response:
     pass
 ```
 
-However, request handlers can be defined with different signatures, depending on their expected parameters:
+However, request handlers can be defined with different signatures, depending on their expected parameters, and they are normalized at application startup.
 
 ### Without any input
 ```python

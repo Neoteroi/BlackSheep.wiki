@@ -1,0 +1,71 @@
+Handlers normalization refers to the set of features that facilitate the definition of request handlers, to offer a better experience to programmers and enable faster development.
+
+A normal request handler is defined as an `async` function, having as input a `blacksheep.Request` object and returning an instance of `blacksheep.Response`.
+
+```python
+@app.route('/home')
+async def home(request):
+    pass
+```
+
+However, request handlers can be defined with different signatures, depending on their expected parameters:
+
+**Without any input**
+```python
+@app.route('/home')
+async def home():
+    return text(f'Hello, World! {datetime.utcnow().isoformat()}')
+```
+
+**Synchronous functions**
+Synchronous functions, without `async` and `await` syntax. They are automatically wrapped in a `async` function, since the framework expects these.
+```python
+@app.route('/foo')
+def foo_message(request):
+    # return a Response
+    pass
+```
+
+**Route parameters**
+Route parameters are automatically bound and injected to request handlers defined by the users of the framework, by matching name. No need to remember how to read the route values from the request object!
+
+```python
+@app.route('/echo/:message')
+def echo(message):
+    return text(message)
+```
+
+**Query string parameters**
+```python
+@app.route('/with-query')
+async def with_query(request: Request, search: str):
+    pass
+```
+
+
+**Type hinting and automatic parsing of parameters**
+For both route bound parameters and query string parameters, BlackSheep framework parses automatically symple types and `List[]` objects.
+
+```python
+from typing import List
+
+@app.route('/with-query')
+async def with_query(request: Request, x: List[str], y: int):
+    # the function is called when `y` can be parsed as integer; BadRequest is returned otherwise
+    # and x must be present, 
+    # example:   /with-query?x=foo&x=ufo&y=20
+    pass
+```
+
+Optional parameters are handled properly:
+```python
+from typing import Optional
+
+@app.route('/with-query')
+async def with_query(request: Request, y: Optional[int]):
+    # the function is called when `y` is None, or can be parsed as integer; BadRequest is returned otherwise
+    # example:   /with-query  is valid
+    # example:   /with-query?y=20  is valid
+    # example:   /with-query?y=foo  is not valid; BadRequest response is returned with a descriptive message
+    pass
+```

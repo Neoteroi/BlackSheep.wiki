@@ -37,7 +37,14 @@ def echo(message):
     return text(message)
 ```
 
+```python
+@app.route('/something/:message/:another_message')
+async def example(message, another_message):
+    pass
+```
+
 ### Query string parameters
+Exactly like route parameters, query string parameters are automatically injected to request handlers when applicable, by matching name.
 ```python
 @app.route('/with-query')
 async def with_query(request: Request, search: str):
@@ -45,7 +52,7 @@ async def with_query(request: Request, search: str):
 ```
 
 ### Type hinting and automatic parsing of parameters
-For both route bound parameters and query string parameters, BlackSheep framework parses automatically symple types and `List[]` objects.
+For both route bound parameters and query string parameters, BlackSheep framework parses automatically symple types (`int, float, bool`) and `List[]` objects. Query string parameters also support lists of values.
 
 ```python
 from typing import List

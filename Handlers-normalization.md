@@ -77,3 +77,17 @@ async def with_query(request: Request, y: Optional[int]):
     # example:   /with-query?y=foo  is not valid; BadRequest response is returned with a descriptive message
     pass
 ```
+
+```python
+from typing import Optional
+
+@app.route('/with-query')
+async def with_query(request: Request, y: Optional[List[int]]):
+    # the function is called when `y` is None, or can be parsed as list of integers; BadRequest is returned otherwise
+    # example:   /with-query  is valid
+    # example:   /with-query?y=20  is valid  -> function is called with [20]
+    # example:   /with-query?y=20&y=12  is valid  -> function is called with [20, 12]
+    # example:   /with-query  is valid  -> function is called with None
+    # example:   /with-query?y=foo  is not valid; BadRequest response is returned with a descriptive message
+    pass
+```

@@ -51,6 +51,15 @@ async def with_query(request: Request, search: str):
     pass
 ```
 
+**Instead of:**
+```python
+@app.route('/with-query')
+async def with_query(request: Request):
+    search = request.query.get('search')
+    if not search:
+        return BadRequest('missing search')
+```
+
 ### Type hinting and automatic parsing of parameters
 For both route bound parameters and query string parameters, BlackSheep framework parses automatically symple types (`int, float, bool`) and `List[]` objects. Query string parameters also support lists of values.
 

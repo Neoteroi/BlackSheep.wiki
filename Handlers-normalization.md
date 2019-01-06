@@ -4,7 +4,7 @@ A normal request handler is defined as an `async` function, having as input a `b
 
 ```python
 @app.route('/home')
-async def home(request):
+async def home(request: Request) -> Response:
     pass
 ```
 

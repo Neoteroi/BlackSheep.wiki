@@ -2,7 +2,7 @@ BlackSheep implements a strategy for exception handling. Every `Application` obj
 
 An exception handler is defined as a function with the following signature:
 ```python
-# where Request and Response are classes from blacksheep
+from blacksheep import Request, Response
 
 async def exception_handler(self, request: Request, exc: Exception) -> Response:
     pass

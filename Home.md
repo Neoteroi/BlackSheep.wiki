@@ -19,6 +19,7 @@ Welcome to the **BlackSheep** wiki!
 * [Configuring server SSL certificates](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-configure-SSL-certificates)
 * [Integration with Jinja2](https://github.com/RobertoPrevato/BlackSheep/wiki/Jinja2)
 * [Strategy to handle exceptions](https://github.com/RobertoPrevato/BlackSheep/wiki/Exceptions-handling)
+* [Handlers normalization](https://github.com/RobertoPrevato/BlackSheep/wiki/Handlers-normalization)
 
 ## Client
 _wip_.

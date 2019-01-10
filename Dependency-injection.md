@@ -17,7 +17,7 @@ When configuring the application for your real run, you want to register the rea
 app.services[CatRepository] = PostgresCatRepository()  # adjust constructor as needed
 ```
 
-When defining request handlers, this service can be automatically injected by the framework:
+When defining request handlers, services can be automatically injected by the framework, if function arguments match the content of `app.services` by name or type annotation:
 
 ```python
 @app.route('/:cat_id')

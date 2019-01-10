@@ -29,7 +29,7 @@ def foo_message(request):
 
 ### Route parameters
 
-Route parameters are automatically bound and injected to request handlers defined by the users of the framework, by matching name. No need to remember how to read the route values from the request object!
+Route parameters can be bound automatically and injected to request handlers defined by the users of the framework, by matching name. No need to remember how to read the route values from the request object!
 
 ```python
 @app.route('/echo/:message')
@@ -44,7 +44,7 @@ async def example(message, another_message):
 ```
 
 ### Query string parameters
-Exactly like route parameters, query string parameters are automatically injected to request handlers when applicable, by matching name. No need to remember how to read the query values from the request object!
+Exactly like route parameters, query string parameters can be injected to request handlers when applicable, by matching name.
 ```python
 @app.route('/with-query')
 async def with_query(request: Request, search: str):

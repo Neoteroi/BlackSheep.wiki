@@ -26,6 +26,7 @@ async def get_cat(cat_id: str, repo: CatRepository):
 ```
 
 Dependency injection improves the architecture, it simplifies testing, and reduces the amount of code that must be typed.
+
 ---
 
 By default the `services` object is a simple dictionary, but it can be replaced by any object implementing a `get(item)` method. This is to not add an additional dependency to `BlackSheep` framework. It is recommended to adopt a solution for dependency injection, like [rodi](https://github.com/RobertoPrevato/rodi), which is a library from the same author of BlackSheep framework.

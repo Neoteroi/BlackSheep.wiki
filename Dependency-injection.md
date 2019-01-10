@@ -3,7 +3,7 @@ BlackSheep supports built-in dependency injection for request handlers. The `app
 When a request handler defines a parameter whose name, or type annotation, can be found in the `services` object of the application at start up time, this service is automatically injected to the function call of the request handler.
 
 ## Example
-For example, your application can define an abstract class for `abc.CatRepository`, and a concrete implementation for automated tests `inmemory.InMemoryCatRepository` and a real one for your application `postgres.PostgresCatRepository`.
+For example, your application can define an abstract class for `CatRepository`, and a concrete implementation for automated tests `InMemoryCatRepository` and a real one for your application `PostgresCatRepository`.
 
 When configuring the application for your automated tests, you want to register a service using the mock cat repository:
 
@@ -11,13 +11,13 @@ When configuring the application for your automated tests, you want to register 
 app.services[CatRepository] = InMemoryCatRepository()
 ```
 
-When configuring the application for your real run, you want to register the real repository using Postgres:
+When configuring the application for your real run, you want to register the repository that uses Postgres:
 
 ```python
 app.services[CatRepository] = PostgresCatRepository()  # adjust constructor as needed
 ```
 
-When defining request handlers, services can be automatically injected by the framework, if function arguments match the content of `app.services` by name or type annotation:
+When defining request handlers, services are automatically injected by the framework, if function arguments match the content of `app.services` by name or type annotation:
 
 ```python
 @app.route('/:cat_id')

@@ -25,7 +25,7 @@ async def get_cat(cat_id: str, repo: CatRepository):
     return await repo.get_cat(cat_id)
 ```
 
-Dependency injection improves the architecture, it simplifies testing, and reduces the amount of code that must be typed.
+Dependency injection improves the architecture, simplifies testing, and reduces the amount of code that must be typed.
 
 ---
 

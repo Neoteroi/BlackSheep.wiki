@@ -104,4 +104,6 @@ async def with_query(request: Request, y: Optional[List[int]]):
     pass
 ```
 
+## Dependency Injection
+Handlers normalization is also related to built-in support for [dependency injection](https://github.com/RobertoPrevato/BlackSheep/wiki/Dependency-injection).
 

@@ -18,5 +18,4 @@ I analyzed Vibora's code, learning many things about `Cython`. Even though we st
 * Cythonized template engine, while I am not interested in writing a new template engine on the server side, since in the last years I always created SPA that built HTML on the client side (in other words, integrating with Jinja2 is perfect solution for the scope of my project)
 * built-in caching mechanism, while I am not interested in including in-memory caching mechanism inside the core project of my web framework: anything like this should reside in a dedicated library, in my opinion
 
-Between October and November 2018 I continued working on my web framework, releasing a beta version at the end of November. I decided for the name `BlackSheep`, both thinking about the animal, and a song from `Sunn O))) and Boris` (`The Sinking Belle Black Sheep` and `The Sinking Belle Blue Sheep`).
-I am planning to release a pure Python implementation of my web framework, with name `BlueSheep`.
+Between October and November 2018 I continued working on my web framework, releasing a beta version at the end of November. I decided for the name `BlackSheep`, both thinking about the animal, and a song from `Sunn O))) and Boris` (`The Sinking Belle Black Sheep`).

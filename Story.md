@@ -1,6 +1,6 @@
 In 2016 I read the article [uvloop: Blazing fast Python networking](https://magic.io/blog/uvloop-blazing-fast-python-networking/) by Yury Selivanov. I got interested in `Cython`, and fascinated with `uvloop`, which is a wrapper to use `libuv` networking library in Python, and `httptools`, wrapper for `HTTP Parser` C library used in Node.js.
 
-In my private time I was already using `Node.js` and, with Python, `aiohttp` and `asyncio` to implement API doing non-blocking IO operations. In the past I used `Flask` when coding in Python, admiring its design and clean code API. 
+In my private time I was already using `Node.js` and, with Python, `aiohttp` and `asyncio` to implement API doing non-blocking IO operations. In the past I used `Flask` when coding in Python, admiring its design and clean architecture. 
 
 In 2017 I studied several Python manuals, among them [Cython, A Guide for Python Programmers](http://shop.oreilly.com/product/0636920033431.do) by Kurt Smith.
 At work I always used `C#` in the last seven years, and in 2017 I started using `ASP.NET Core` regularly: the newest web framework from Microsoft, which by the way uses a new server from Microsoft: `Kestrel`, which internally uses `libuv`, too, like `uvloop`.

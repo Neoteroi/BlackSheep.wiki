@@ -1,9 +1,9 @@
-In 2016 I read the article [uvloop: Blazing fast Python networking](https://magic.io/blog/uvloop-blazing-fast-python-networking/) by Yury Selivanov. I got interested in `Cython`, and fascinated with `uvloop`, which is a wrapper to use `libuv` networking library in Python, and `httptools`, wrapper for `HTTP Parser` C library used in Node.js.
+In 2016 I read the article [uvloop: Blazing fast Python networking](https://magic.io/blog/uvloop-blazing-fast-python-networking/) by Yury Selivanov. I got interested in `Cython`, and fascinated with `uvloop`, which is a wrapper to use `libuv` networking library in Python, and `httptools`, wrapper for `HTTP Parser` C library.
 
 In my private time I was already using `Node.js` and, with Python, `aiohttp` and `asyncio` to implement API doing non-blocking IO operations. In the past I used `Flask` when coding in Python, admiring its design and clean architecture. 
+While at work, I used `C#` in the last years, and in 2017 I started using `ASP.NET Core` regularly: the newest web framework from Microsoft, which by the way uses a new server from Microsoft: `Kestrel`, which internally uses `libuv`, too, like `uvloop`.
 
 In 2017 I studied several Python manuals, among them [Cython, A Guide for Python Programmers](http://shop.oreilly.com/product/0636920033431.do) by Kurt Smith.
-At work I always used `C#` in the last seven years, and in 2017 I started using `ASP.NET Core` regularly: the newest web framework from Microsoft, which by the way uses a new server from Microsoft: `Kestrel`, which internally uses `libuv`, too, like `uvloop`.
 
 In 2018 I started considering to write a web framework, built on what Yury Selivanov did. The basic idea was to write base classes to handle HTTP header, requests, responses and contents with `Cython`, taking benefit from static typing and compilation, for those operations that are done more often in a web framework: like parsing headers and request bodies, writing responses.
 

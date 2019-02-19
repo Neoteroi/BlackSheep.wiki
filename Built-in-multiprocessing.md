@@ -14,6 +14,3 @@ app = Application(options=ServerOptions(host='', port=8000, processes_count=cpu_
 
 ## Monitoring of processes
 In BlackSheep, multi-threading is used to monitor the health of spawned processes (when stucked, processes are killed and recreated), and to monitor the connections for each instance of the `Application`, and update the current server time.
-
-## Brother for PyPy
-I am planning to release a pure Python implementation of my web framework, for [PyPy](https://pypy.org), with name `BlueSheep`.

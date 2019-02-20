@@ -91,6 +91,8 @@ async def get_user_account(request):
     # ...
 ```
 
+### Automatic binding
+
 Parameters are automatically bound, if the request handler signature contains parameters with matching name, for example:
 
 ```python
@@ -99,3 +101,5 @@ Parameters are automatically bound, if the request handler signature contains pa
 async def get_user_account(request, user_id, account_id):
     # ...
 ```
+
+This can be combined with services registered in the application, refer to [Dependency injection](https://github.com/RobertoPrevato/BlackSheep/wiki/Dependency-injection).

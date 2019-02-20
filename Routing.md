@@ -90,3 +90,12 @@ async def get_user_account(request):
     account_id = request.route_values.get('account_id')
     # ...
 ```
+
+Parameters are automatically bound, if the request handler signature contains parameters with matching name, for example:
+
+```python
+
+@app.route('/api/v1/users/:user_id/account/:account_id')
+async def get_user_account(request, user_id, account_id):
+    # ...
+```

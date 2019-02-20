@@ -1,4 +1,4 @@
-BlackSheep implements an integration with built-in `logging` module, for access and error logs. Logging is completely disabled by default and there are no hidden "fees" during code execution, due to no-op logging calls. Enabling this kind of logging causes the configuration of a dedicated middleware.
+BlackSheep implements an integration with built-in `logging` module, for access and error logs. Logging is completely disabled by default and there are no hidden "fees" during code execution, that would be caused by no-op logging calls. Enabling this kind of logging causes the configuration of a dedicated middleware.
 
 In this example, logging is enabled for accesses and application messages: logging happens on console and on rotating files on the file system.
 ```python

@@ -1,4 +1,4 @@
-BlackSheep implements an integration with built-in `logging` module, to log access and error on files. Logging is completely disabled by default and there are no hidden "fees" during code execution, that would be caused by no-op logging calls. Enabling this kind of logging causes the configuration of a dedicated middleware.
+BlackSheep implements an integration with built-in `logging` module, to log access and error on files. Logging is completely disabled by default and there are no hidden "fees" during code execution, that would be caused by no-op logging calls.
 
 This kind of logging is basic and simple, meant for development and debugging purposes:
 1. logs are organized in folders by application start date stamp (YYYYMMDD)
@@ -20,7 +20,7 @@ logging.basicConfig(level=logging.DEBUG,
 
 app = Application()
 
-app.use_sync_logging()
+app.use_sync_logging()  # <-- activates logging to files
 
 
 @app.route('/')
@@ -31,7 +31,7 @@ async def home(request):
 app.start()
 ```
 
-Custom logging can be achieved implementing middlewares as desired, for example to integrate with services such as [Datadog](https://www.datadoghq.com) or [Azure Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-overview).
+Custom logging should be implemented using middlewares, for example to integrate with services such as [Datadog](https://www.datadoghq.com) or [Azure Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-overview).
 
 ## Recommendations
 The author created a library to work with async-friendly logging destinations (databases, external apis, etc.); and also a library to integrate with Azure Application Insights from applications using `asyncio`. It is recommended to use async-friendly ways to log, and a system like Application Insights to collect telemetries from web applications.

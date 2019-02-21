@@ -27,6 +27,20 @@ app.on_stop += dispose_http_client
 
 ```
 
+When following this approach, the http client can be automatically injected to request handlers like in this example:
+```python
+# Note: html below is --> 
+#    from blacksheep.server.responses import html
+
+@app.route('/proxy')
+async def get_something(http_client):
+    response = await http_client.get('https://docs.python.org/3/')
+
+    assert response is not None
+    data = await response.text()
+    return html(data)
+```
+
 Otherwise, instantiate a single connection pool and use it across several instances of HTTP clients:
 
 ```python

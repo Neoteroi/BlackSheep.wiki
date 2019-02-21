@@ -59,7 +59,7 @@ Services configured this way are automatically injected in request handlers, whe
 ```python
 async def dispose_example(app):
     service = app.services[Example]
-    service.dispose()
+    await service.dispose()
 
 app.on_stop += dispose_example
 ```

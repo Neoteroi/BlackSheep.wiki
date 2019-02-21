@@ -23,6 +23,7 @@ Welcome to the **BlackSheep** wiki!
 
 ## Client
 * [HTTP Connection Pooling](https://github.com/RobertoPrevato/BlackSheep/wiki/Connection-pooling)
+* [Client side middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-middlewares)
 * [Client logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-logging)
 * [Handling of HTTPS](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-HTTPS-handling)
 

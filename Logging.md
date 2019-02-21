@@ -37,5 +37,5 @@ app.start()
 ## Recommendations
 The author created a library to work with async-friendly logging destinations (databases, external apis, etc.); and also a library to integrate with Azure Application Insights from applications using `asyncio`. It is recommended to use async-friendly ways to log, and a system like Application Insights to collect telemetries from web applications.
 
-* [rolog](github.com/RobertoPrevato/rolog)
-* [asynapplicationinsights](github.com/RobertoPrevato/asynapplicationinsights)
+* [rolog](https://github.com/RobertoPrevato/rolog)
+* [asynapplicationinsights](https://github.com/RobertoPrevato/asynapplicationinsights)

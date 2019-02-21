@@ -17,6 +17,8 @@ When configuring the application for your real run, you want to register the rep
 app.services[CatRepository] = PostgresCatRepository()  # adjust constructor as needed
 ```
 
+### Automatic binding
+
 When defining request handlers, services are automatically injected by the framework, if function arguments match the content of `app.services` by name or type annotation:
 
 ```python
@@ -26,6 +28,41 @@ async def get_cat(cat_id: str, repo: CatRepository):
 ```
 
 Dependency injection improves the architecture, simplifies testing, and reduces the amount of code that must be typed.
+
+### Services that require asynchronous initialization
+Services that require asynchronous initialization can be configured inside `app_start` callbacks, like in the following example:
+
+```python
+class Example:
+
+    def __init__(self, text):
+        self.text = text
+
+
+async def configure_something(app):
+    await asyncio.sleep(0.5)  # simulate 500 ms delay
+
+    # configure a service (this will be automatically injected in request handlers)
+    app.services[Example] = Example('Hello World')
+
+
+app.on_start += configure_something
+
+
+@app.route('/')
+async def home(service: Example):
+    return text(f'{service.text}! {datetime.utcnow().isoformat()}')
+```
+
+Services configured this way are automatically injected in request handlers, when a parameter name or type annotation matches a key inside `app.services`. Services that require disposing should be disposed in `on_stop` callback.
+
+```python
+async def dispose_example(app):
+    service = app.services[Example]
+    service.dispose()
+
+app.on_stop += dispose_example
+```
 
 ---
 

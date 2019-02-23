@@ -25,7 +25,7 @@ Welcome to the **BlackSheep** wiki!
 * [HTTP Connection Pooling](https://github.com/RobertoPrevato/BlackSheep/wiki/Connection-pooling)
 * [Client side middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-middlewares)
 * [Client logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-logging)
-* [Handling of HTTPS](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-HTTPS-handling)
+* [Handling of HTTPS](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-handling-SSL-contexts)
 
 ---
 For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).

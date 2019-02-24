@@ -3,7 +3,6 @@ This is a list of missing client features.
 ## Planned for development
 
 * Handling of HTTP 1xx informational statuses
-* Support for [`HTTP 100 Continue`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/100)
 * Support for accept-range and bytes ranges
 * Automatic handling of gzip and deflate
 

@@ -10,7 +10,9 @@
 * Middleware for antiforgery token
 * Middleware for OpenID Connect challenge
 
-## Not planned for development:
+---
+
+# Not planned for development:
 
 ### Proxies
 Support for proxies is currently out of the scope of `BlackSheep` framework.

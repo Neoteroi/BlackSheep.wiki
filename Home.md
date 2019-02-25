@@ -27,5 +27,8 @@ Welcome to the **BlackSheep** wiki!
 * [Client logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-logging)
 * [Handling of HTTPS](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-handling-SSL-contexts)
 
+## Scope
+* [Missing features](https://github.com/RobertoPrevato/BlackSheep/wiki/Missing-features)
+
 ---
 For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).

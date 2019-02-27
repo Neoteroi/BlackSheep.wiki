@@ -26,6 +26,7 @@ async def delete_item(request):
     item_id = request.route_values.get('item_id')
     # continue...
 
+
 app.start()
 ```
 
@@ -64,6 +65,7 @@ async def delete_item_by_id(request):
 app.router.add_get('/api/item/:item_id', get_item_by_id)
 app.router.add_post('/api/item', create_item)
 app.router.add_delete('/api/item/:item_id', delete_item_by_id)
+
 
 app.start()
 ```

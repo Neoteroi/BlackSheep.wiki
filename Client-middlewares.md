@@ -6,9 +6,11 @@ Middlewares on the server are functions that are executed in order, at every req
 
 ```python
 async def client_example_middleware(request, next_handler):
+
     # do something before the request is sent
     response = await next_handler(request)
-    # do something with the response
+
+    # do something with the response from remote server
     return response
 
 client = ClientSession()

@@ -12,19 +12,19 @@ app = Application()
 @app.router.get('/api/item/:item_id')
 async def get_item_by_id(request):
     item_id = request.route_values.get('item_id')
-    #  TODO
+    # continue...
 
 
 @app.router.post('/api/item')
 async def create_item(request):
     data = await request.json()
-    #  TODO
+    # continue...
 
 
 @app.router.delete('/api/item/:item_id')
 async def delete_item(request):
     item_id = request.route_values.get('item_id')
-    #  TODO
+    # continue...
 
 app.start()
 ```
@@ -33,7 +33,7 @@ Another option is to use the `app.route` function, to register the same handler 
 ```python
 @app.route('/foo', methods=['GET', 'HEAD'])
 async def foo(request):
-    #  TODO
+    # continue...
 ```
 
 Yet another option, alternative to decorators, is as follows:
@@ -48,17 +48,17 @@ app = Application()
 
 async def get_item_by_id(request):
     item_id = request.route_values.get('item_id')
-    #  TODO
+    # continue...
 
 
 async def create_item(request):
     data = await request.json()
-    #  TODO
+    # continue...
 
 
 async def delete_item_by_id(request):
     item_id = request.route_values.get('item_id')
-    #  TODO
+    # continue...
 
 
 app.router.add_get('/api/item/:item_id', get_item_by_id)

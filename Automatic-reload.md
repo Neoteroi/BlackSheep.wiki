@@ -1,6 +1,6 @@
-One of the "killer features" of the wonderful `Flask` web framework, is the ability to automatically restart the application when source code changes. This is extremely useful during development, as it removes the tedious and time consuming need to restart the application manually while working on the back end.
+One of the best features of the wonderful `Flask` web framework, is the ability to automatically restart the application when source code changes. This is extremely useful during development, as it removes the tedious and time consuming need to restart the application manually while working on the back end.
 
-The feature comes from [`Werkzeug`](https://github.com/pallets/werkzeug), and is adopted with minor modifications in `BlackSheep`. The license of Werkzeug is included in the file that was taken from it.
+The feature comes from [`Werkzeug`](https://github.com/pallets/werkzeug), and is adopted with minor modifications in `BlackSheep`. The license of Werkzeug is included in the file that was taken.
 
 ## Using hot reload in BlackSheep framework
 Automatic reload is active by default when running the `Application` in `debug` mode and using a single process:

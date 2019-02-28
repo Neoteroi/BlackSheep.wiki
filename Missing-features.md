@@ -13,6 +13,9 @@
 
 # Not planned for development:
 
+### Sessions
+Support for sessions is currently out of the scope of the project. `BlackSheep` targets sessionless apis using JWT Bearer authentication. Implementation of code to help handling OpenID Connect challenge and OAuth has precedence.
+
 ### Proxies
 Support for proxies is currently out of the scope of `BlackSheep` framework.
 

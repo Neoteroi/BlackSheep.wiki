@@ -1,6 +1,5 @@
 ## Planned for development
 
-* Handling of HTTP 1xx informational statuses
 * Support for accept-range and bytes ranges
 * Automatic handling of gzip and deflate
 * CORS middleware and strategy to handle their configuration

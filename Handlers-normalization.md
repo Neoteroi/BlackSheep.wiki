@@ -1,4 +1,4 @@
-Handlers normalization in `BlackSheep` framework, refers to the set of features that facilitate the definition of request handlers, to offer a better experience to programmers and enable faster development.
+Handlers normalization in `BlackSheep` framework refers to the set of features that facilitate the definition of request handlers, to offer a better experience to programmers and enable faster development.
 
 A normal request handler is defined as an `async` function, having as input a `blacksheep.Request` object and returning an instance of `blacksheep.Response`.
 

@@ -10,7 +10,7 @@ async def get_chunked_text(request):
         yield b'sit'
         yield b'amet'
 
-    return HttpResponse(200, content=HttpContent(b'text/plain', data=chunk_text))
+    return Response(200, content=Content(b'text/plain', data=chunk_text))
 
 @app.router.get('/chunked-text-async-generator')
 async def get_chunked_text(request):
@@ -25,5 +25,5 @@ async def get_chunked_text(request):
         await asyncio.sleep(0.1)
         yield b'amet'
 
-    return HttpResponse(200, content=HttpContent(b'text/plain', data=chunk_text))
+    return Response(200, content=Content(b'text/plain', data=chunk_text))
 ```

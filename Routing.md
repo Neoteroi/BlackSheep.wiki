@@ -30,11 +30,16 @@ async def delete_item(request):
 app.start()
 ```
 
-Another option is to use the `app.route` function, to register the same handler to more methods:
+Another option is to use the `app.route` function:
 ```python
+@app.route('/ufo')
+async def ufo(request):
+    # handle request...
+
+
 @app.route('/foo', methods=['GET', 'HEAD'])
 async def foo(request):
-    # continue...
+    # handle request...
 ```
 
 Yet another option, alternative to decorators, is as follows:

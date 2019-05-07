@@ -3,7 +3,7 @@ BlackSheep supports built-in dependency injection for request handlers. The `app
 When a request handler defines a parameter whose name, or type annotation, can be found in the `services` object of the application at start up time, this service is automatically injected to the function call of the request handler.
 
 ## Example
-For example, your application can define an abstract class for `CatRepository`, and a concrete implementation for automated tests `InMemoryCatRepository` and a real one for your application `PostgresCatRepository`.
+For example, your application can define an abstract class `CatRepository`, a concrete implementation for automated tests `InMemoryCatRepository`, and a real one for your application `PostgresCatRepository`.
 
 When configuring the application for your automated tests, you want to register a service using the mock cat repository:
 

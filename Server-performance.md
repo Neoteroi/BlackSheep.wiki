@@ -2,4 +2,4 @@ Rounds of tests by TechEmpower from April and May 2019 demonstrate positive resu
 * run from the [19th of April 2019](https://www.techempower.com/benchmarks/#section=test&runid=fa5f0eca-f8fe-4abf-9d2e-05d251fba24b&hw=ph&test=json&l=zijzen-7)
 * run from the [26th of April 2019](https://www.techempower.com/benchmarks/#section=test&runid=76a34044-54d6-4349-adfe-863c2d5ae756&hw=ph&test=json&l=zijzen-7)
 
-Good performance, relatively speaking for a Python web framework (still much slower than a framework built with a statically typed language, like ASP.NET Core using C#) is mostly explained by the use of uvloop (libuv), httptools (http-parser), and asyncio. The performance is similar to the one of ASGI frameworks based on Uvicorn (like Starlette and FastAPI).
+High performance, relatively speaking for a Python web framework (still much slower than modern frameworks built with a statically typed language, like ASP.NET Core using C#) is mostly explained by the use of uvloop (libuv), httptools (http-parser), and asyncio. The performance is similar to the one of ASGI frameworks based on Uvicorn (like Starlette and FastAPI).

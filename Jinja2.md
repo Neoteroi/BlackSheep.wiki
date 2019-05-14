@@ -41,6 +41,21 @@ example.py <-- file containing server definition
 
 If the `use_templates` function is called more than once, the Jinja2 environment is configured only once, but new `view` functions are returned. It is recommended to keep this setup in a single file, and import the `view` function in files that define routes for the application.
 
+## Async mode
+It is possible to enable Jinja2 [async mode](http://jinja.pocoo.org/docs/2.10/api/#async-support), using the parameter `enable_async`:
+
+```python
+render = use_templates(app, loader=PackageLoader('tests.testapp', 'templates'), enable_async=enable_async)
+```
+
+When `enable_async` is true, the render function is asynchronous, otherwise it is synchronous.
+
+```python
+    @app.router.get(b'/')
+    async def home():
+        return await render('home', title='Example')
+```
+
 ## Loading templates
 It is possible to load templates by name including '.html', or without file extension; '.html' extension is added automatically. Extension must be lower case.
 

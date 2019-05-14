@@ -7,6 +7,7 @@ pip install Jinja2
 ## Configuration
 This example shows how to use Jinja2 templating engine with BlackSheep:
 ```python
+from jinja2 import PackageLoader
 from blacksheep.server import Application
 from blacksheep.server.templating import use_templates
 

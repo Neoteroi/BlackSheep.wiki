@@ -1,13 +1,12 @@
-BlackSheep implements "Model Binding", a feature inspired by [ASP.NET web framework](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-2.2).
-It provides automatic binding and parsing of request parameters. This improves code quality and developer's experience, since it provides a strategy to parse and read values from request objects, and removes the need to code inside request handlers part that read values from query string, body, headers, etc.
-At application startup request handlers are normalized, and bindings are configured; meaning: binder classes that extract parameters from requests are configured for each method with a signature different than single `request` parameter. Binding can be implicit, or explicit when the programmer specifies exact value binders from `blacksheep.server.bindings`.
+BlackSheep implements "Model Binding", a feature inspired by [ASP.NET web framework](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-2.2), which consists in automatic binding and parsing of request parameters. This improves code quality and developer's experience, since it provides a strategy to parse and read values from request objects, and removes the need to code inside request handlers part that read values from query string, body, headers, etc.
+At application startup request handlers are normalized, and bindings are configured; meaning: binder classes that extract parameters from requests are configured for each handler, depending on its method signature. Binding can be implicit, or explicit when the programmer specifies exact value binders from `blacksheep.server.bindings`.
 
 > **Note:** In this documentation, the terms "Value Binding" and "value binders" are also used.
 
 ## Explicit binding
 Binders for request handlers can be defined explicitly, using type hints and classes from `blacksheep.server.bindings`.
 
-Example:
+**Example:**
 ```python
 from blacksheep.server.bindings import (FromJson,
                                         FromHeader,

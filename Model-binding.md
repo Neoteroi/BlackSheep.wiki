@@ -22,7 +22,7 @@ async def example(a: FromQuery(List[str]),
                   e: FromHeader(name='X-Example')):
     pass
 ```
-In this case, a user defined request handler for HTTP PUT on `/:d/` route, will get called after extracting parameters from the request object:
+In this case, the request handler for HTTP PUT on `/:d/` route, will get called after extracting parameters from the request object:
 * a list of strings from the query string, from a parameter with name 'a'
 * a service of type `Dog`, from configured `application.services` (Dependency Injection)
 * a request body JSON payload, of type `Cat`

@@ -20,6 +20,7 @@ Welcome to the **BlackSheep** wiki!
 * [Integration with Jinja2](https://github.com/RobertoPrevato/BlackSheep/wiki/Jinja2)
 * [Strategy to handle exceptions](https://github.com/RobertoPrevato/BlackSheep/wiki/Exceptions-handling)
 * [Handlers normalization](https://github.com/RobertoPrevato/BlackSheep/wiki/Handlers-normalization)
+* [Model Binding](https://github.com/RobertoPrevato/BlackSheep/wiki/Model-binding)
 * [Automatic reload during development](https://github.com/RobertoPrevato/BlackSheep/wiki/Automatic-reload)
 
 ## Client

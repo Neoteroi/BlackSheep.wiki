@@ -68,3 +68,4 @@ Implicit bindings happen with this priority:
 1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (str, int, float, bool, List, List[str/int/float/bool]) then a FromQuery parameter is configured
 1. If the parameter has a type hint, then a `FromJson` binder is configured.
 
+Binding is implicit if type hint for a parameter don't use an instance of `Binder`. Explicit and implicit binding can be mixed freely.

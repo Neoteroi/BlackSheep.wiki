@@ -31,6 +31,9 @@ In this case, a user defined request handler for HTTP PUT on `/:d/` route, will 
 
 If input parameters cannot be extracted, a `BadRequest` exception is raised and the client receives HTTP 400 explaining the cause of the problem.
 
+## Custom binders
+It is possible to define custom binders, subclassing from `Binder`, `SyncBinder`, and other classes from `bindings` module.
+
 ### Optional parameters
 To define optional parameters, there are two options:
 1. using `typing.Optional` hint

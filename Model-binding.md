@@ -29,6 +29,26 @@ In this case, a user defined request handler for HTTP PUT on `/:d/` route, will 
 * a string, from `d` route value
 * a string, from 'X-Example' request header
 
+If input parameters cannot be extracted, a `BadRequest` exception is raised and the client receives HTTP 400 explaining the cause of the problem.
+
+### Optional parameters
+To define optional parameters, there are two options:
+1. using `typing.Optional` hint
+2. specifying 'required=False' when configuring explicit binders
+
+```python
+@app.router.get(b'/')
+async def example(a: FromQuery(List[str] required=False):
+    pass
+```
+
+Or,
+```python
+@app.router.get(b'/')
+async def example(a: FromQuery(Optional[List[str]]):
+    pass
+```
+
 ## Implicit binding
 An example of implicit binding is as follows: in the request handler below, `culture_code` and `area` are read from request route values, because the route contains parameters with matching name.
 

@@ -24,7 +24,7 @@ async def example(a: FromQuery(List[str]),
 ```
 In this case, a user defined request handler for HTTP PUT on `/:d/` route, will get called after extracting parameters from the request object:
 * a list of strings from the query string, from a parameter with name 'a'
-* a service of type `Dog`, from configured application.services (Dependency Injection)
+* a service of type `Dog`, from configured `application.services` (Dependency Injection)
 * a request body JSON payload, of type `Cat`
 * a string, from `d` route value
 * a string, from 'X-Example' request header

@@ -1,10 +1,10 @@
-BlackSheep implements "Model Binding", a feature inspired by [ASP.NET web framework](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-2.2), which consists in automatic binding and parsing of request parameters. This improves code quality and developer's experience, since it provides a strategy to parse and read values from request objects, and removes the need to code inside request handlers part that read values from query string, body, headers, etc.
-At application startup request handlers are normalized, and bindings are configured; meaning: binder classes that extract parameters from requests are configured for each handler, depending on its method signature. Binding can be implicit, or explicit when the programmer specifies exact value binders from `blacksheep.server.bindings`.
+BlackSheep implements "Model Binding", a feature inspired by [ASP.NET web framework](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-2.2), consisting in automatic binding and parsing of request parameters. This improves code quality and developer's experience, since it provides a strategy to parse and read values from request objects, and removes the need to code inside request handlers parts that read values from query string, body, headers, etc.
+At application startup request handlers are normalized, and bindings are configured; meaning: binder classes that extract parameters from requests are configured for each handler, depending on methods' signatures. Binding can be implicit, or explicit when the programmer specifies exact value binders from `blacksheep.server.bindings`.
 
 > **Note:** In this documentation, the terms "Value Binding" and "value binders" are also used.
 
 ## Explicit binding
-Binders for request handlers can be defined explicitly, using type hints and classes from `blacksheep.server.bindings`.
+Value binders can be defined explicitly, using type hints and classes from `blacksheep.server.bindings`.
 
 **Example:**
 ```python
@@ -59,5 +59,9 @@ async def home(request, culture_code, area):
 ```
 In this case, configured binders are of type `FromRoute`.
 
-Implicit binding 
+Implicit bindings happen with this priority:
+1. If method route contains a parameter with matching name, a `FromRoute` binder is configured.
+1. If a service is configured inside app.services, by name or type hint, then a `FromServices` is configured.
+1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (str, int, float, bool, List, List[str/int/float/bool]) then a FromQuery parameter is configured
+1. If the parameter has a type hint, then a `FromJson` binder is configured.
 

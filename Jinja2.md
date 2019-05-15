@@ -45,15 +45,15 @@ If the `use_templates` function is called more than once, the Jinja2 environment
 It is possible to enable Jinja2 [async mode](http://jinja.pocoo.org/docs/2.10/api/#async-support), using the parameter `enable_async`:
 
 ```python
-render = use_templates(app, loader=PackageLoader('tests.testapp', 'templates'), enable_async=enable_async)
+view = use_templates(app, loader=PackageLoader('tests.testapp', 'templates'), enable_async=enable_async)
 ```
 
-When `enable_async` is true, the render function is asynchronous, otherwise it is synchronous.
+When `enable_async` is true, the function returned by `use_templates` is asynchronous, otherwise it is synchronous.
 
 ```python
     @app.router.get(b'/')
     async def home():
-        return await render('home', title='Example')
+        return await view('home', title='Example')
 ```
 
 ## Loading templates

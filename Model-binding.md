@@ -37,7 +37,7 @@ It is possible to define custom binders, subclassing from `Binder`, `SyncBinder`
 ### Optional parameters
 To define optional parameters, there are two options:
 1. using `typing.Optional` hint
-2. specifying 'required=False' when configuring explicit binders
+2. specifying `required=False` when configuring explicit binders
 
 ```python
 @app.router.get(b'/')
@@ -58,14 +58,14 @@ An example of implicit binding is as follows: in the request handler below, `cul
 ```python
 @app.router.get(b'/:culture_code/:area')
 async def home(request, culture_code, area):
-    return text(f'Hello, World! {datetime.utcnow().isoformat()} {culture_code} {area}')
+    return text(f'Request for: {culture_code} {area}')
 ```
 In this case, configured binders are of type `FromRoute`.
 
 Implicit bindings happen with this priority:
 1. If method route contains a parameter with matching name, a `FromRoute` binder is configured.
 1. If a service is configured inside app.services, by name or type hint, then a `FromServices` is configured.
-1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (str, int, float, bool, List, List[str/int/float/bool]) then a FromQuery parameter is configured
+1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (`str, int, float, bool, List, List/Sequence/Tuple[str/int/float/bool]`) then a `FromQuery` parameter is configured
 1. If the parameter has a type hint, then a `FromJson` binder is configured.
 
 Binding is implicit if type hint for a parameter don't use an instance of `Binder`. Explicit and implicit binding can be mixed freely.

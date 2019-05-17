@@ -52,7 +52,7 @@ async def example(a: FromQuery(Optional[List[str]]):
 ```
 
 ## Implicit binding
-Implicit binding happen when:
+Binding happens implicitly when:
 1. a request handler has a signature with parameters different than `request`
 1. parameters are not annotated with types, or are annotated with type hints that are not instances of `Binder` class
 

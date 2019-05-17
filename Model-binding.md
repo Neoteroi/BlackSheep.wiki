@@ -27,7 +27,7 @@ In this case, the request handler for HTTP PUT on `/:d/` route, will get called 
 * a service of type `Dog`, from configured `application.services` (Dependency Injection)
 * a request body JSON payload, of type `Cat`
 * a string, from `d` route value
-* a string, from 'X-Example' request header
+* a string, from `X-Example` request header
 
 If input parameters cannot be extracted, a `BadRequest` exception is raised and the client receives HTTP 400 explaining the cause of the problem.
 
@@ -37,7 +37,7 @@ It is possible to define custom binders, subclassing from `Binder`, `SyncBinder`
 ### Optional parameters
 To define optional parameters, there are two options:
 1. using `typing.Optional` hint
-2. specifying `required=False` when configuring explicit binders
+1. specifying `required=False` when configuring explicit binders
 
 ```python
 @app.router.get(b'/')

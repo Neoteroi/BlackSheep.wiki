@@ -53,6 +53,10 @@ async def example(a: FromQuery(Optional[List[str]]):
 ```
 
 ## Implicit binding
+Implicit binding happen when:
+1. a request handler has a signature with parameters different than `request`
+1. parameters are not annotated with types, or are annotated with type hints that are not instances of `Binder` class
+
 An example of implicit binding is as follows: in the request handler below, `culture_code` and `area` are read from request route values, because the route contains parameters with matching name.
 
 ```python
@@ -63,9 +67,17 @@ async def home(request, culture_code, area):
 In this case, configured binders are of type `FromRoute`.
 
 Implicit bindings happen with this priority:
-1. If method route contains a parameter with matching name, a `FromRoute` binder is configured.
-1. If a service is configured inside app.services, by name or type hint, then a `FromServices` is configured.
-1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (`str, int, float, bool, List, List/Sequence/Tuple[str/int/float/bool]`) then a `FromQuery` parameter is configured
-1. If the parameter has a type hint, then a `FromJson` binder is configured.
+1. If the route contains a parameter with matching name, a `FromRoute` binder is configured.
+1. If a service is configured inside app.services, matching by name or type hint, a `FromServices` is configured.
+1. If the parameter type hint is not configured, or is configured as a type that suits query string parameters (`str, int, float, bool, List, List/Sequence/Tuple[str/int/float/bool]`) then a `FromQuery` parameter is configured. By default a list of strings is injected when the request handler is called.
+1. If the parameter has a type hint different than simple types listed above, then a `FromJson` binder is configured.
 
-Binding is implicit if type hint for a parameter don't use an instance of `Binder`. Explicit and implicit binding can be mixed freely.
+Explicit and implicit binding can be mixed freely, so this is a valid example:
+
+```python
+@app.router.post(b'/:culture_code')
+async def home(request, culture_code, item: FromJson(Item)):
+    # culture_code comes from route (is a str)
+    # item is an instance of Item class
+    return text(f'Request for: {culture_code}')
+```

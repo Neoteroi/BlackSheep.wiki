@@ -78,6 +78,6 @@ Explicit and implicit binding can be mixed freely, so this is a valid example:
 @app.router.post(b'/:culture_code')
 async def home(request, culture_code, item: FromJson(Item)):
     # culture_code comes from route (is a str)
-    # item is an instance of Item class
+    # item is an instance of Item class, parsed from JSON input
     return text(f'Request for: {culture_code}')
 ```

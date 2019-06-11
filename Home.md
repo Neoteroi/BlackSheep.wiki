@@ -22,6 +22,7 @@ Welcome to the **BlackSheep** wiki!
 * [Handlers normalization](https://github.com/RobertoPrevato/BlackSheep/wiki/Handlers-normalization)
 * [Model Binding](https://github.com/RobertoPrevato/BlackSheep/wiki/Model-binding)
 * [Automatic reload during development](https://github.com/RobertoPrevato/BlackSheep/wiki/Automatic-reload)
+* [Authentication and authorization strategies](https://github.com/RobertoPrevato/BlackSheep/wiki/Authentication-and-authorization-strategies)
 
 ## Client
 * [HTTP Connection Pooling](https://github.com/RobertoPrevato/BlackSheep/wiki/Connection-pooling)

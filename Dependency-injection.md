@@ -1,6 +1,6 @@
-BlackSheep supports built-in dependency injection for request handlers. The `application` object exposes a `services` property, which is bound to every handled request.
+BlackSheep supports built-in dependency injection for request handlers. The `application` object exposes a `services` property, which can be used to register services at startup.
 
-Dependency injection is provided by [rodi](https://github.com/RobertoPrevato/rodi), a library from the same author of BlackSheep framework, supporting `singleton`, `scoped`, and `transient` life style for activated services.
+Dependency injection is provided by [rodi](https://github.com/RobertoPrevato/rodi), a library from the same author of BlackSheep framework, supporting `singleton`, `scoped`, and `transient` life style for activated services. Singleton services never change after first activation, scoped services are activated once per resolution context (potentially once per web request), and transient services are activated every time they are required. 
 
 When a request handler defines a parameter whose name, or type annotation, can be found in the `services` object of the application at start up time, this service is automatically injected to the function call of the request handler.
 

@@ -1,10 +1,13 @@
 Welcome to the **BlackSheep** wiki!
 
 <p align="left">
-  <img width="320" height="271" src="https://raw.githubusercontent.com/RobertoPrevato/BlackSheep/master/black-sheep.svg?sanitize=true" alt="Black Sheep">
+  <img width="320" height="271" src="https://labeuwstacc.blob.core.windows.net/github/blacksheep.png" alt="Black Sheep">
 </p>
 
 ---
+# NOTA BENE
+Since version `0.1.2`, BlackSheep drops its HTTP Server implementation and adopts ASGI. This documentation is under development and being updated, to reflect the new design. Please expect the documentation to be out of date until end of **August 2019**.
+
 ## Server
 
 * [Introduction: the story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)

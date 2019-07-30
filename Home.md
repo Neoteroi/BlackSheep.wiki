@@ -6,7 +6,7 @@ Welcome to the **BlackSheep** wiki!
 
 ---
 # NOTA BENE
-Starting from version `0.1.2`, BlackSheep drops its HTTP Server implementation and adopts ASGI. This documentation is under development and being updated, to reflect the new design. Please expect the documentation to be out of date until end of **August 2019**.
+Starting from version `0.1.2`, BlackSheep drops its HTTP Server implementation and adopts ASGI. This documentation is under development and being updated, to reflect the new design. Please expect the documentation to be out of date, until the end of **August 2019**.
 
 ## Server
 

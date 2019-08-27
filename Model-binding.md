@@ -1,5 +1,5 @@
 BlackSheep implements "Model Binding", a feature inspired by [ASP.NET web framework](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/model-binding?view=aspnetcore-2.2), consisting in automatic binding and parsing of request parameters. This improves code quality and developer's experience, since it provides a strategy to read values from request objects, and removes the need to write inside request handlers parts that read values from query string, body, headers, etc.
-Request handlers are normalized at application startup, and depending on their signatures, binder classes that extract parameters from requests are configured. Binding can be implicit, or explicit when the programmer specifies exact binders from `blacksheep.server.bindings`.
+Request handlers are normalized at application startup, to minimize overhead. Binding can be implicit, or explicit when the programmer specifies exact binders from `blacksheep.server.bindings`.
 
 > **Note:** In this documentation, the terms "Value Binding" and "value binders" are also used.
 

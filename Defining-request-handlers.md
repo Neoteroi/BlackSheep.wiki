@@ -1,6 +1,6 @@
 `BlackSheep` provides two ways to handle request handlers: using functions, and class methods.
 
-## Function request handler
+## Request handlers as functions
 Request handlers can be defined as functions, decorated to be associated with a route:
 
 ```python
@@ -14,9 +14,14 @@ app = Application()
 @app.route('/')
 async def home(request):
     return text(f'Hello, World! {datetime.utcnow().isoformat()}')
+
+
+@app.route('/foo')
+async def foo(request):
+    return text('foo')
 ```
 
-## Class
+## Request handlers as class methods
 Request handlers can also be defined as class methods, using classes that inherit the `blacksheep.server.controllers.Controller` class (name taken from MVC architecture), and define routes using a router's methods.
 
 ```python

@@ -1,4 +1,6 @@
-# BlackSheepMVC
+Getting started with project templates.
+
+## BlackSheepMVC
 [MVC project template](https://github.com/RobertoPrevato/BlackSheepMVC)
 ... _work in progress_
 
@@ -6,5 +8,5 @@
 * Dependency injection
 * Strategy to handle application settings, by configuration files and environmental variables
 
-# BlackSheepAPI
+## BlackSheepAPI
 ... _work in progress_

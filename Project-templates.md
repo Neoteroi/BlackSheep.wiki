@@ -9,6 +9,6 @@ Common properties of all project templates:
 [MVC project template](https://github.com/RobertoPrevato/BlackSheepMVC)
 ... _work in progress_
 
-## BlackSheepPlain
-Plain project, using functions as request handlers.
+## BlackSheepEmptyProject
+[Empty project template](https://github.com/RobertoPrevato/BlackSheepEmptyProject).
 ... _work in progress_

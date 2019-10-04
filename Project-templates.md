@@ -2,6 +2,7 @@ Getting started with project templates.
 
 Common properties of all project templates:
 * Onion architecture
+* * a
 * Dependency injection
 * Strategy to handle application settings, by configuration files and environmental variables
 

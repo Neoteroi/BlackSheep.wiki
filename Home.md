@@ -5,12 +5,11 @@ Welcome to the **BlackSheep** wiki!
 </p>
 
 ---
-# NOTA BENE
-Starting from version `0.1.2`, BlackSheep drops its HTTP Server implementation and adopts ASGI. This documentation is under development and being updated, to reflect the new design. Please expect the documentation to be out of date, until the end of **August 2019**.
 
 ## Server
 
 * [Introduction: the story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
+* [Project templates](https://github.com/RobertoPrevato/BlackSheep/wiki/Project-templates)
 * [Examples](https://github.com/RobertoPrevato/BlackSheep/wiki/Examples)
 * [Routing](https://github.com/RobertoPrevato/BlackSheep/wiki/Routing)
 * [Middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Middlewares)

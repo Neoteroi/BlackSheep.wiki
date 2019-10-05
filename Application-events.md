@@ -1,4 +1,4 @@
-BlackSheep implements application events, currently two kind of events are handled: `on_start` and `on_stop`. These two events can be used to configure dependencies and dispose them when the application stops, such as db connections pools.
+BlackSheep implements application `on_start` and `on_stop` events. These two events can be used to configure dependencies and dispose them when the application stops, such as db connections pools.
 A basic example to illustrate how to register event handlers to `on_start` and `on_stop` events is as follows:
 
 ```python

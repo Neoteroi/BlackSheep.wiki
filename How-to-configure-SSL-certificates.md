@@ -1,4 +1,4 @@
-To use an SSL server certificate during local development, refer to the documentation of the ASGI HTTP Server of your choice. BlackSheep web framework is abstracted from handling connections, therefore it is not concerned with handling SSL Contexts. The client, instead, is still concerned with these operations, and by default uses a safe SSL context with certificates from `certifi` package.
+To use a server SSL certificate during local development (to use HTTPS in your localhost), refer to the documentation of the ASGI HTTP Server of your choice. BlackSheep web framework is abstracted from handling connections, therefore it is not concerned with handling SSL Contexts. The HTTP client in BlackSheep, instead, is still concerned with these operations, and by default uses a safe SSL context with trusted certificates from [`certifi` package](https://github.com/certifi/python-certifi).
 
 ## How to create a self-signed certificate for local development
 *1.* Generate a private key and a certificate (here code for `openssl` tool)

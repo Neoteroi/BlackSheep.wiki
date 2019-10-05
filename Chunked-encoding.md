@@ -27,3 +27,5 @@ async def get_chunked_text(request):
 
     return Response(200, content=Content(b'text/plain', data=chunk_text))
 ```
+
+When serving static files, chunked encoding is used by default

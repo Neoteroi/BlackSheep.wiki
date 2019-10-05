@@ -1,28 +1,4 @@
-This page describes how to configure an SSL certificate for a server, and also how to configure a self-signed SSL certificate for local development, using `openssl` tool.
-
-## Using HTTPS
-When configuring your `blacksheep.server.Application` object, include the configuration to use a certificate. The solution is using the built-in `ssl.SSLContext` class, therefore the certificate and key arguments are file paths. In the example below the certificate and key are in the same folder where the server is executing.
-
-```python
-from blacksheep.server import Application, ServerOptions
-
-app = Application(options=ServerOptions(host='localhost', port=443))
-
-app.use_server_cert('example.crt', 'example.key')
-```
-
-### Alternative:
-To have more control, create the instance of `ssl.SSLContext` and pass it to the `ServerOptions` constructor.
-
-```python
-import ssl
-from blacksheep.server import Application, ServerOptions
-
-context = ssl.create_default_context(ssl.Purpose.CLIENT_AUTH)
-context.load_cert_chain(certfile='example.crt', keyfile='example.key')
-
-app = Application(options=ServerOptions(host='localhost', port=443, ssl_context=context))
-```
+To use an SSL server certificate during local development, refer to the documentation of the ASGI HTTP Server of your choice. BlackSheep web framework is abstracted from handling connections, therefore it is not concerned with handling SSL Contexts. The client, instead, is still concerned with these operations, and by default uses a safe SSL context with certificates from `certifi` package.
 
 ## How to create a self-signed certificate for local development
 *1.* Generate a private key and a certificate (here code for `openssl` tool)
@@ -30,6 +6,6 @@ app = Application(options=ServerOptions(host='localhost', port=443, ssl_context=
 openssl req -x509 -newkey rsa:4096 -sha256 -days 3650 -nodes -keyout example.key -out example.crt -subj /CN=localhost -addext subjectAltName=DNS:localhost,IP:127.0.0.1
 ```
 
-*2.* Configure your web application to use them, like described above. At this point your web application is able to handle requests and responses over HTTPS, but your browsers won't trust the certificate. All complex work is done inside `asyncio`: the SSLContext is used in the [`asyncio.loop.create_server`](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.loop.create_server) function.
+*2.* Configure your web application to use them, like described in the HTTP server of your choice. For example, for Uvicorn the documentation is described here: [https://www.uvicorn.org/settings/](https://www.uvicorn.org/settings/). Once configured, your web application is able to handle requests and responses over HTTPS, but your browsers won't trust the certificate.
 
-*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome just go to `Settings`, look for 'certificates'; go to this section and use the `Import` feature to import `example.crt`. Additional configuration is needed for `Firefox` (not covered here).
+*3.* Import the certificate in your browser, configuring it as trusted. For example, in Opera and Chrome go to `Settings`, look for 'certificates'; go to this section and use the `Import` feature to import `example.crt`. Additional configuration is needed for `Firefox` (not covered here).

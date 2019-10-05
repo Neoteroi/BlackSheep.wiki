@@ -4,7 +4,7 @@ Implementation: [/blacksheep/client/pool.py](https://github.com/RobertoPrevato/B
 
 Connections are created using `asyncio` function `loop.create_connection`.
 
-## Considerations about `ClientSession` class
+## Considerations about ClientSession class
 To make the client more user-friendly, default connection pools are reused by loop id. This is to prevent users from killing the performance of their applications simply by instantiating many times `ClientSession` (for example, at every web request).
 
 However, it is recommended to instantiate a single instance of HTTP client and register it as service of the application:

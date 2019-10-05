@@ -8,7 +8,6 @@ Welcome to the **BlackSheep** wiki!
 
 ## Server
 
-* [Examples](https://github.com/RobertoPrevato/BlackSheep/wiki/Examples)
 * [Request handlers defined as functions, or class methods](https://github.com/RobertoPrevato/BlackSheep/wiki/Defining-request-handlers)
 * [Project templates](https://github.com/RobertoPrevato/BlackSheep/wiki/Project-templates)
 * [Routing](https://github.com/RobertoPrevato/BlackSheep/wiki/Routing)

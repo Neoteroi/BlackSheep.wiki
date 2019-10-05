@@ -8,7 +8,7 @@ Welcome to the **BlackSheep** wiki!
 
 ## Server
 
-* [Introduction: the story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
+
 * [Project templates](https://github.com/RobertoPrevato/BlackSheep/wiki/Project-templates)
 * [Examples](https://github.com/RobertoPrevato/BlackSheep/wiki/Examples)
 * [Routing](https://github.com/RobertoPrevato/BlackSheep/wiki/Routing)
@@ -34,6 +34,9 @@ Welcome to the **BlackSheep** wiki!
 
 ## Scope
 * [Missing features](https://github.com/RobertoPrevato/BlackSheep/wiki/Missing-features)
+
+## Others
+* [The story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
 
 ---
 For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).

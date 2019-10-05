@@ -1,4 +1,4 @@
-BlackSheep framework supports chunked responses through a simple api: defining an `Content` object bound to a generator yielding bytes. In such case, responses are written with chunked encoding. Code fragments below show examples with both a regular generator and an asynchronous generator:
+Following examples demonstrate how chunked encoding can be used in responses: defining an `Content` object bound to a generator yielding bytes. Examples below show both a regular generator and an asynchronous generator:
 
 ```python
 @app.router.get('/chunked-text')

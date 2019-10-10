@@ -3,6 +3,7 @@ BlackSheep framework implements routing, as a way to register handlers for diffe
 Examples
 ```python
 from blacksheep.server import Application
+from blacksheep.server.bindings import FromJson
 from blacksheep import HttpResponse, TextContent
 
 
@@ -15,16 +16,18 @@ async def get_item_by_id(request):
     # continue...
 
 
+class Item:
+    ...
+
+
 @app.router.post('/api/item')
-async def create_item(request):
-    data = await request.json()
-    # continue...
+async def create_item(request, item: FromJson(Item)):
+    ...
 
 
 @app.router.delete('/api/item/:item_id')
-async def delete_item(request):
-    item_id = request.route_values.get('item_id')
-    # continue...
+async def delete_item(request, item_id ):
+    ...
 
 
 app.start()

@@ -51,7 +51,7 @@ class Home(Controller):
 ```
 Using controllers has the following benefits:
 * Controllers support dependency injection to receive services for their constructors, in addition to dependency injection for every single request handler
-* Controllers support defining an `on_request(request: Request)` method, that gets called at every single web request
+* Controllers support defining an `on_request(request: Request)` method, that gets called at every single web request, and `on_response(response: Response)` method
 
 They can therefore help avoiding code repetition, in some circumstances.
 

@@ -6,6 +6,12 @@ Welcome to the **BlackSheep** wiki!
 
 ---
 
+## Getting started
+Get started using these project templates:
+
+* [MVC project template](https://github.com/RobertoPrevato/BlackSheepMVC)
+* [Empty project template](https://github.com/RobertoPrevato/BlackSheepEmptyProject)
+
 ## Server
 
 * [Request handlers defined as functions, or class methods](https://github.com/RobertoPrevato/BlackSheep/wiki/Defining-request-handlers)

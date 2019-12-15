@@ -1,6 +1,5 @@
 ## Planned for development
 
-* Support for accept-range and bytes ranges
 * Automatic handling of gzip and deflate
 * CORS middleware and strategy to handle their configuration
 * Support for `Windows` (requires support for disabling `uvloop` and falling back to built-in event loop)

@@ -4,9 +4,9 @@ BlackSheep supports serving static files.
 app.serve_files('static', discovery=True)
 ```
 
-In dynamic mode, a match-all route ("*") is configured in the application router for `GET` and `HEAD`, and files are read dynamically from a configured folder upon web requests. 
+When serving files this way, a match-all route ("*") is configured in the application router for `GET` and `HEAD`, and files are read from the configured folder upon web requests. 
 
-## Dynamic mode
+## Example
 In this example, files under a folder called `example` are served dynamically. Since `discovery` parameter is `True`, the route handler returns the list of files, when URL path matches the name of a folder. If it was `False` (default), `404 Not Found` would be returned for folders.
 
 ```python

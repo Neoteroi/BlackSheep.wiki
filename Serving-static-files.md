@@ -15,8 +15,6 @@ from blacksheep.server import Application
 app = Application()
 
 app.serve_files('example', discovery=True)
-
-app.start()
 ```
 
 ## File extensions

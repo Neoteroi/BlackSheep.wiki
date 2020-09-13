@@ -32,7 +32,6 @@ Get started using these project templates:
 ## Client
 * [HTTP Connection Pooling](../wiki/Connection-pooling)
 * [Client side middlewares](../wiki/Client-middlewares)
-* [Client logging](../wiki/Client-logging)
 
 ## Scope
 * [Missing features](../wiki/Missing-features)

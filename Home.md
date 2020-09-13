@@ -9,39 +9,36 @@ Welcome to the **BlackSheep** wiki!
 ## Getting started
 Get started using these project templates:
 
-* [MVC project template](https://github.com/RobertoPrevato/BlackSheepMVC)
-* [Empty project template](https://github.com/RobertoPrevato/BlackSheepEmptyProject)
+* [MVC project template](..MVC)
+* [Empty project template](..EmptyProject)
 
 ## Server
 
-* [Request handlers defined as functions, or class methods](https://github.com/RobertoPrevato/BlackSheep/wiki/Defining-request-handlers)
-* [Project templates](https://github.com/RobertoPrevato/BlackSheep/wiki/Project-templates)
-* [Routing](https://github.com/RobertoPrevato/BlackSheep/wiki/Routing)
-* [Middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Middlewares)
-* [Logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Logging)
-* [Application events](https://github.com/RobertoPrevato/BlackSheep/wiki/Application-events)
-* [Serving static files](https://github.com/RobertoPrevato/BlackSheep/wiki/Serving-static-files)
-* [Wrapping functions](https://github.com/RobertoPrevato/BlackSheep/wiki/Wrapping-functions)
-* [Chunked encoding](https://github.com/RobertoPrevato/BlackSheep/wiki/Chunked-encoding)
-* [Configuring server SSL certificates](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-configure-SSL-certificates)
-* [Integration with Jinja2](https://github.com/RobertoPrevato/BlackSheep/wiki/Jinja2)
-* [Strategy to handle exceptions](https://github.com/RobertoPrevato/BlackSheep/wiki/Exceptions-handling)
-* [Handlers normalization](https://github.com/RobertoPrevato/BlackSheep/wiki/Handlers-normalization)
-* [Model Binding](https://github.com/RobertoPrevato/BlackSheep/wiki/Model-binding)
-* [Automatic reload during development](https://github.com/RobertoPrevato/BlackSheep/wiki/Automatic-reload)
-* [Authentication and authorization strategies](https://github.com/RobertoPrevato/BlackSheep/wiki/Authentication-and-authorization-strategies)
+* [Request handlers defined as functions, or class methods](../wiki/Defining-request-handlers)
+* [Routing](../wiki/Routing)
+* [Middlewares](../wiki/Middlewares)
+* [Application events](../wiki/Application-events)
+* [Serving static files](../wiki/Serving-static-files)
+* [Wrapping functions](../wiki/Wrapping-functions)
+* [Chunked encoding](../wiki/Chunked-encoding)
+* [Integration with Jinja2](../wiki/Jinja2)
+* [Strategy to handle exceptions](../wiki/Exceptions-handling)
+* [Handlers normalization](../wiki/Handlers-normalization)
+* [Model Binding](../wiki/Model-binding)
+* [Automatic reload during development](../wiki/Automatic-reload)
+* [Authentication and authorization strategies](../wiki/Authentication-and-authorization-strategies)
+* [How to develop locally using HTTPS](../wiki/How-to-develop-locally-using-HTTPS)
 
 ## Client
-* [HTTP Connection Pooling](https://github.com/RobertoPrevato/BlackSheep/wiki/Connection-pooling)
-* [Client side middlewares](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-middlewares)
-* [Client logging](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-logging)
-* [Handling of HTTPS](https://github.com/RobertoPrevato/BlackSheep/wiki/Client-handling-SSL-contexts)
+* [HTTP Connection Pooling](../wiki/Connection-pooling)
+* [Client side middlewares](../wiki/Client-middlewares)
+* [Client logging](../wiki/Client-logging)
 
 ## Scope
-* [Missing features](https://github.com/RobertoPrevato/BlackSheep/wiki/Missing-features)
+* [Missing features](../wiki/Missing-features)
 
 ## Others
-* [The story behind BlackSheep](https://github.com/RobertoPrevato/BlackSheep/wiki/Story)
+* [The story behind BlackSheep](../wiki/Story)
 
 ---
-For information on how to develop locally, go here: [How to set up a development environment](https://github.com/RobertoPrevato/BlackSheep/wiki/How-to-set-up-a-developoment-environment).
+For information on how to develop locally, go here: [How to set up a development environment](../wiki/How-to-set-up-a-developoment-environment).

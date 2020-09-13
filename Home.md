@@ -9,8 +9,8 @@ Welcome to the **BlackSheep** wiki!
 ## Getting started
 Get started using these project templates:
 
-* [MVC project template](..MVC)
-* [Empty project template](..EmptyProject)
+* [MVC project template](https://github.com/RobertoPrevato/BlackSheepMVC)
+* [Empty project template](https://github.com/RobertoPrevato/BlackSheepEmptyProject)
 
 ## Server
 

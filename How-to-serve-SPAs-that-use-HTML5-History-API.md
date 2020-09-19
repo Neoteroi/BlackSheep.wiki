@@ -1,4 +1,4 @@
-To serve an SPA that uses HTML5 History API, configure files serving with a `fallback_document="index.html"` if the index file is called this way.
+To serve an SPA that uses HTML5 History API, configure files serving with a `fallback_document="index.html"` if the index file is called "index.html" (like it happens in most scenarios).
 
 ```python
 from blacksheep.server import Application

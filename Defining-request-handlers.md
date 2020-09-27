@@ -12,37 +12,38 @@ from blacksheep.server.responses import text, json
 app = Application()
 
 
-# HTTP GET /
 @app.route("/")
 async def home():
+    # HTTP GET /
     return text(f"Hello, World!")
 
 
-# HTTP GET /example
-# HTTP HEAD /example
-# HTTP TRACE /example
 @app.route("/example", methods=["GET", "HEAD", "TRACE"])
 async def home():
+    # HTTP GET /example
+    # HTTP HEAD /example
+    # HTTP TRACE /example
     return text(f"Hello, World!")
 
 
-# HTTP GET /foo
 @app.route("/foo")
 async def get_foo():
+    # HTTP GET /foo
     return json({
         "id": "1",
         "message": "Hello, World!"
     })
 
 
-# HTTP POST /foo
 @app.router.post("/foo")
 async def create_foo():
+    # HTTP POST /foo
     ...
 
-# HTTP PUT /foo
+
 @app.router.put("/foo")
 async def update_foo():
+    # HTTP PUT /foo
     ...
 ```
 
@@ -50,30 +51,46 @@ async def update_foo():
 Request handlers can also be defined as class methods, using classes that inherit the `blacksheep.server.controllers.Controller` class (name taken from MVC architecture), and define routes using a router's methods.
 
 ```python
+from dataclasses import dataclass
 from datetime import datetime
 from blacksheep.server import Application
-from blacksheep.server.responses import text
-from blacksheep.server.controllers import Controller, get
+from blacksheep.server.responses import text, json
+from blacksheep.server.controllers import Controller, get, post
 
 
 app = Application()
 
 
+# example input contract:
+@dataclass
+class CreateFooInput:
+    name: str
+    nice: bool
+
+
 class Home(Controller):
 
     def greet(self):
-        return 'Hello World'
+        return "Hello World"
 
-    @get('/')
+    @get("/")
     async def index(self, request: Request):
-        assert isinstance(self, Home)
+        # HTTP GET /
         return text(self.greet())
 
-    @get('/foo')
+    @get("/foo")
     async def foo(self):
-        assert isinstance(self, Home)
-        return text('foo')
+        # HTTP GET /foo
+        return json({"id": 1, "name": "foo", "nice": True})
+
+    @post("/foo")
+    async def create_foo(self, foo: CreateFooInput):
+        # HTTP POST /foo
+        # with foo instance automatically injected parsing the request body as JSON
+        # if the value cannot be parsed as CreateFooInput, Bad Request is returned automatically
+        return json({"status": True})
 ```
+
 Using controllers has the following benefits:
 * Controllers support dependency injection to receive services for their constructors, in addition to dependency injection for every single request handler
 * Controllers support defining an `on_request(request: Request)` method, that gets called at every single web request, `on_response(response: Response)` method, and base `route` (defined as class method) for all handlers defined in the class.

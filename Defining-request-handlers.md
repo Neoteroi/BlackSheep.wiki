@@ -91,13 +91,14 @@ class Home(Controller):
         return json({"status": True})
 ```
 
+
 Using controllers has the following benefits:
 * Controllers support dependency injection to receive services for their constructors, in addition to dependency injection for every single request handler
 * Controllers support defining an `on_request(request: Request)` method, that gets called at every single web request, `on_response(response: Response)` method, and base `route` (defined as class method) for all handlers defined in the class.
 
 They can therefore help avoiding code repetition, in some circumstances.
 
-The following example shows how dependency injection can be used for controllers' constructors, and an implementation of `on_request` method:
+The following example shows how dependency injection can be used for controllers" constructors, and an implementation of `on_request` method:
 ```py
 
 app = Application()
@@ -115,12 +116,12 @@ class Home(Controller):
         self.settings = settings  # NB: controllers are instantiated dynamically at every web request
 
     async def on_request(self, request: Request):
-        print('[*] Received a request!!')
+        print("[*] Received a request!!")
 
     def greet(self):
         return self.settings.greetings
 
-    @get('/')
+    @get("/")
     async def index(self, request: Request):
         return text(self.greet())
 

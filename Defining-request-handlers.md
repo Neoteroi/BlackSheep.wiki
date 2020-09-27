@@ -6,19 +6,44 @@ Request handlers can be defined as functions, decorated to be associated with a 
 ```python
 from datetime import datetime
 from blacksheep.server import Application
-from blacksheep.server.responses import text
+from blacksheep.server.responses import text, json
 
 
 app = Application()
 
-@app.route('/')
-async def home(request):
-    return text(f'Hello, World! {datetime.utcnow().isoformat()}')
+
+# HTTP GET /
+@app.route("/")
+async def home():
+    return text(f"Hello, World!")
 
 
-@app.route('/foo')
-async def foo(request):
-    return text('foo')
+# HTTP GET /example
+# HTTP HEAD /example
+# HTTP TRACE /example
+@app.route("/example", methods=["GET", "HEAD", "TRACE"])
+async def home():
+    return text(f"Hello, World!")
+
+
+# HTTP GET /foo
+@app.route("/foo")
+async def get_foo():
+    return json({
+        "id": "1",
+        "message": "Hello, World!"
+    })
+
+
+# HTTP POST /foo
+@app.router.post("/foo")
+async def create_foo():
+    ...
+
+# HTTP PUT /foo
+@app.router.put("/foo")
+async def update_foo():
+    ...
 ```
 
 ## Request handlers as class methods

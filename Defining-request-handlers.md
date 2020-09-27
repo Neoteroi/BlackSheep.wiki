@@ -113,7 +113,8 @@ class Settings:
 class Home(Controller):
 
     def __init__(self, settings: Settings):
-        self.settings = settings  # NB: controllers are instantiated dynamically at every web request
+        # controllers are instantiated dynamically at every web request
+        self.settings = settings  
 
     async def on_request(self, request: Request):
         print("[*] Received a request!!")
@@ -125,7 +126,11 @@ class Home(Controller):
     async def index(self, request: Request):
         return text(self.greet())
 
-# NB:
+# when configuring the application, register
+# a singleton of the application settings,
+# this service is automatically injected into request handlers
+# having a signature parameter type annotated `: Settings`, or
+# having name "settings", without type annotations
 app.services.add_instance(Settings(value))
 ```
 

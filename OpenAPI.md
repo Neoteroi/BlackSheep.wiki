@@ -65,4 +65,93 @@ When the application is bound to the OpenAPIHandler, the application answers web
 * `/openapi.json`
 * `/openapi.yaml`
 
+Paths can be configured when creating the instance of `OpenAPIHandler`:
+
+```python
+docs = OpenAPIHandler(
+    info=Info(title="Example", version="0.0.1"),
+    ui_path="/swagger-ui",
+    json_spec_path="/swagger.json",
+    yaml_spec_path="/swagger.yml",
+)
+```
+
+### UI
 ![OpenAPI Simple Example](https://labeuwstacc.blob.core.windows.net/posts/openapi-simple-example.png)
+
+### JSON specification
+
+```json
+{
+    "openapi": "3.0.3",
+    "info": {
+        "title": "Example",
+        "version": "0.0.1"
+    },
+    "paths": {
+        "/hello": {
+            "get": {
+                "responses": {
+                    "200": {
+                        "description": "Returns Hello!"
+                    }
+                },
+                "tags": [
+                    "Greetings"
+                ],
+                "operationId": "hello",
+                "summary": "Used to express a greeting, answer a telephone, or attract attention.",
+                "description": "Used to express a greeting, answer a telephone, or attract attention."
+            }
+        },
+        "/good-evening": {
+            "get": {
+                "responses": {
+                    "200": {
+                        "description": "Returns Good evening!"
+                    }
+                },
+                "tags": [
+                    "Greetings"
+                ],
+                "operationId": "good_evening",
+                "summary": "Used to say hello to someone in the evening.",
+                "description": "Used to say hello to someone in the evening."
+            }
+        }
+    },
+    "components": {}
+}
+```
+
+### YAML specification
+
+```yaml
+openapi: 3.0.3
+info:
+    title: Example
+    version: 0.0.1
+paths:
+    /hello:
+        get:
+            responses:
+                '200':
+                    description: Returns Hello!
+            tags:
+            - Greetings
+            operationId: hello
+            summary: Used to express a greeting, answer a telephone, or attract attention.
+            description: Used to express a greeting, answer a telephone, or attract
+                attention.
+    /good-evening:
+        get:
+            responses:
+                '200':
+                    description: Returns Good evening!
+            tags:
+            - Greetings
+            operationId: good_evening
+            summary: Used to say hello to someone in the evening.
+            description: Used to say hello to someone in the evening.
+components: {}
+```

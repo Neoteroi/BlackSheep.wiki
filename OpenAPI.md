@@ -12,6 +12,7 @@ documentation:
 ![OpenAPI Docs](https://labeuwstacc.blob.core.windows.net/posts/openapi-docs.png)
 
 ## Example
+The code below shows a basic example of how the `OpenAPIHandler` class is used to provide endpoints for OpenAPI Documentation and specification files.
 
 ```python
 import uvicorn
@@ -44,5 +45,24 @@ async def good_evening(request):
     """
     return text(f"Good evening!")
 ```
+
+For best performance, inspections are executed only at application start, after all request handlers have been normalized. This is a good feature because it means that the code for OpenAPI documentation is not intrusive for requests handlers and does not slow down the code that handles web requests.
+
+The `OpenAPIHandler` automatically generates portions of the specification file depending on:
+* configured routes for request handlers (paths)
+* configured binders for request handlers (i.e. parameters from query, request body, headers, cookies, route, etc.)
+* uses the `docstring` of request handlers to obtain a default summary and description text (if not specified manually)
+* tags, if the `ApiController` class is used to configure routes
+* [dataclasses](https://docs.python.org/3/library/dataclasses.html) and subclasses of `Pydantic models`(https://pydantic-docs.helpmanual.io) are automatically inspected to generate `Schemas`, also supporting subclassing - meaning that the code also inspects subclasses
+
+additionally, it exposes methods to manually configure details such as:
+* summary, description, responses (which should be specified)
+* deprecated methods
+* ignored methods (excluded from the specification file)
+
+When the application is bound to the OpenAPIHandler, the application answers web requests to the following paths:
+* `/docs`
+* `/openapi.json`
+* `/openapi.yaml`
 
 ![OpenAPI Simple Example](https://labeuwstacc.blob.core.windows.net/posts/openapi-simple-example.png)

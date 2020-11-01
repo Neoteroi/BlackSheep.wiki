@@ -76,8 +76,6 @@ docs = OpenAPIHandler(
 )
 ```
 
-### UI
-
 ![OpenAPI Simple Example](https://labeuwstacc.blob.core.windows.net/posts/openapi-simple-example.png)
 
 ### JSON specification

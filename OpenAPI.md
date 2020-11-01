@@ -46,7 +46,7 @@ async def good_evening(request):
     return text(f"Good evening!")
 ```
 
-For best performance, inspections are executed only at application start, after all request handlers have been normalized. This is a good feature because it means that the code for OpenAPI documentation is not intrusive for requests handlers and does not slow down the code that handles web requests.
+Inspections are executed only at application start, after all request handlers have been normalized. This is a good feature because it means that the code for OpenAPI documentation is not intrusive for requests handlers and does not slow down the code that handles web requests.
 
 The `OpenAPIHandler` automatically generates portions of the specification file depending on:
 * configured routes for request handlers (paths)
@@ -77,6 +77,7 @@ docs = OpenAPIHandler(
 ```
 
 ### UI
+
 ![OpenAPI Simple Example](https://labeuwstacc.blob.core.windows.net/posts/openapi-simple-example.png)
 
 ### JSON specification

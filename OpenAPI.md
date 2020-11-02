@@ -7,7 +7,7 @@ a Swagger UI to inspect the API at `/docs` path.
 See the source code of the [`BlackSheep-MVC` project template](https://github.com/RobertoPrevato/BlackSheepMVC), to see how documentation is organized and configured (`app.docs`, `app.controllers.docs`).
 
 After running the application using, navigate to its `/docs` path to see the
-documentation. An example looks like this:
+documentation. The provided UI looks like this:
 
 ![OpenAPI Docs](https://labeuwstacc.blob.core.windows.net/posts/openapi-docs.png)
 

@@ -1,4 +1,4 @@
-Following examples demonstrate how chunked encoding can be used in responses: defining an `Content` object bound to a generator yielding bytes. Examples below show both a regular generator and an asynchronous generator:
+The following example demonstrates how chunked encoding can be used in responses: defining a `StreamedContent` bound to a generator yielding bytes.
 
 ```python
 import asyncio

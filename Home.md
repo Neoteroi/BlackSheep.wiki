@@ -19,7 +19,6 @@ Get started using these project templates:
 * [Middlewares](../wiki/Middlewares)
 * [Application events](../wiki/Application-events)
 * [Serving static files](../wiki/Serving-static-files)
-* [Wrapping functions](../wiki/Wrapping-functions)
 * [Chunked encoding](../wiki/Chunked-encoding)
 * [Integration with Jinja2](../wiki/Jinja2)
 * [Strategy to handle exceptions](../wiki/Exceptions-handling)

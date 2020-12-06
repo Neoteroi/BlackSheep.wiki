@@ -2,7 +2,6 @@
 
 * Automatic handling of gzip and deflate
 * CORS middleware and strategy to handle their configuration
-* Support for `Windows` (requires support for disabling `uvloop` and falling back to built-in event loop)
 * Support for `PyPy` (requires support for alternatives to `uvloop`, since currently it is not stable under PyPy)
 * Middleware for JWT Bearer token authentication (OAuth 2)
 * Middleware for antiforgery token
